@@ -1,7 +1,7 @@
 # Deletion Queue — `thegraveyard`
 
 > **Zero Unilateral Destruction Policy:** Repositories and sub-tracks listed under **Flagged for Deletion** have been compacted into verified Minimum Effective Archives (`tombs/<repo>/` or `remnants/<id>/`) and are safe to remove locally upon Oliver's command.
-> Run `python3 scripts/scan_graveyard.py` to audit live disk sizes, tomb integrity, `HEAD` SHA drift, and [`wiki/`](wiki/INDEX.md) meditation coverage.
+> Run `python3 scripts/scan_graveyard.py` to audit live disk sizes, tomb integrity, `HEAD` SHA drift, and **The Crypt** ([`crypt/INDEX.md`](crypt/INDEX.md)) coverage.
 
 ---
 
@@ -13,13 +13,15 @@ weft-qec | 75.10 MB | /home/oliver/code/weft-qec | git@github.com:ojr-projects/w
 
 ---
 
-## 2. Flagged Tracks for Deletion (`6` Tracks | `5.34 MB` Reclaimable)
+## 2. Flagged Tracks for Deletion (`8` Tracks | `5.99 MB` Reclaimable)
 
 ```text
 Multicollis-maximalis__07_twinpeaks       |   3.22 MB | /home/oliver/code/Multicollis-maximalis/workspaces/07_twinpeaks       | remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md
 weft-hillclimb__02_weft_fiber             |   1.08 MB | /home/oliver/code/weft-hillclimb/workspaces/02_weft_fiber             | remnants/weft-hillclimb__02_weft_fiber/TOMB.md
 weft-hillclimb__07_weft_radon             | 625 KB    | /home/oliver/code/weft-hillclimb/workspaces/07_weft_radon             | remnants/weft-hillclimb__07_weft_radon/TOMB.md [DEP: weft-repair/scripts/v03_exp_radon_apobec_hairpins.py]
 Multicollis-maximalis__01_nhanes_extremal | 440 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/01_nhanes_extremal | remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md
+Multicollis-maximalis__09_scalefree_me    | 356 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/09_scalefree_me    | remnants/Multicollis-maximalis__09_scalefree_me/TOMB.md
+Multicollis-maximalis__10_scalefree_sga   | 308 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/10_scalefree_sga   | remnants/Multicollis-maximalis__10_scalefree_sga/TOMB.md
 weft-hillclimb__10_weft_dupguard          |   2 KB    | /home/oliver/code/weft-hillclimb/workspaces/tier2_lab/10_weft_dupguard | remnants/weft-hillclimb__10_weft_dupguard/TOMB.md
 weft-hillclimb__09_weft_snapback          |   2 KB    | /home/oliver/code/weft-hillclimb/workspaces/tier2_lab/09_weft_snapback | remnants/weft-hillclimb__09_weft_snapback/TOMB.md
 ```

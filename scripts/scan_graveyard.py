@@ -8,9 +8,9 @@ Audits sibling git repositories against GRAVEYARD_MANIFEST.json:
      DELETED_LOCAL reclaimed space, and any git HEAD drift since compaction.
   4. Detects newly killed whole-repo candidates (top-level KILL_REPORT.md) and
      new unharvested sub-workspace KILL_REPORT.md files.
-  5. Audits Graveyard Meditator Wikipedia coverage (wiki/INDEX.md and
-     wiki/interactions/<id>.md for every tomb + remnant) and flags
-     FRESH_DEAD_UNMEDITATED items as high priority.
+  5. Audits The Crypt (`crypt/INDEX.md` and `crypt/interactions/<id>.md`
+     for every tomb + remnant) and flags FRESH_DEAD_UNMEDITATED items
+     as high priority.
 """
 
 from __future__ import annotations
@@ -320,14 +320,14 @@ def scan(graveyard_root: Path, code_root: Path) -> dict[str, Any]:
                 }
             )
 
-    # Audit Graveyard Meditator Wikipedia coverage
-    wiki_dir = graveyard_root / "wiki"
-    wiki_index_ok = (wiki_dir / "INDEX.md").is_file() and (wiki_dir / "INDEX.md").stat().st_size > 0
+    # Audit The Crypt (internal knowledge base) coverage
+    crypt_dir = graveyard_root / "crypt"
+    crypt_index_ok = (crypt_dir / "INDEX.md").is_file() and (crypt_dir / "INDEX.md").stat().st_size > 0
     all_corpse_ids = sorted(list(tombs_cfg.keys()) + list(remnants_cfg.keys()))
     fresh_dead_unmeditated: list[str] = []
     meditated_count = 0
     for cid in all_corpse_ids:
-        page = wiki_dir / "interactions" / f"{cid}.md"
+        page = crypt_dir / "interactions" / f"{cid}.md"
         if page.is_file() and page.stat().st_size > 0:
             meditated_count += 1
         else:
@@ -341,7 +341,7 @@ def scan(graveyard_root: Path, code_root: Path) -> dict[str, Any]:
         r["tomb_bytes"] for r in flagged_for_deletion + local_gone_ready_to_mark + deleted_local_tombs + other_tomb_states
     )
     total_remnant_bytes = sum(r["tomb_bytes"] for r in remnants_report)
-    wiki_bytes = dir_size_bytes(wiki_dir) if wiki_dir.exists() else 0
+    crypt_bytes = dir_size_bytes(crypt_dir) if crypt_dir.exists() else 0
 
     return {
         "graveyard_root": str(graveyard_root),
@@ -363,8 +363,8 @@ def scan(graveyard_root: Path, code_root: Path) -> dict[str, Any]:
         "total_tomb_human": human_bytes(total_tomb_bytes),
         "total_remnant_bytes": total_remnant_bytes,
         "total_remnant_human": human_bytes(total_remnant_bytes),
-        "wiki_bytes": wiki_bytes,
-        "wiki_human": human_bytes(wiki_bytes),
+        "crypt_bytes": crypt_bytes,
+        "crypt_human": human_bytes(crypt_bytes),
         "flagged_for_deletion": flagged_for_deletion,
         "flagged_tracks_for_deletion": flagged_tracks_for_deletion,
         "local_gone_ready_to_mark": local_gone_ready_to_mark,
@@ -379,9 +379,9 @@ def scan(graveyard_root: Path, code_root: Path) -> dict[str, Any]:
         "exclusions": exclusions_report,
         "parked_notices": parked_notices,
         "subworkspace_kills": subworkspace_kills,
-        "wiki_index_ok": wiki_index_ok,
-        "wiki_meditated_count": meditated_count,
-        "wiki_total_corpses": len(all_corpse_ids),
+        "crypt_index_ok": crypt_index_ok,
+        "crypt_meditated_count": meditated_count,
+        "crypt_total_corpses": len(all_corpse_ids),
         "fresh_dead_unmeditated": fresh_dead_unmeditated,
     }
 
@@ -486,9 +486,9 @@ def print_human_report(report: dict[str, Any]) -> None:
             print(f"  - {err}")
 
     print(
-        f"\n[7] GRAVEYARD MEDITATOR WIKI COVERAGE: "
-        f"{report['wiki_meditated_count']}/{report['wiki_total_corpses']} corpses meditated | "
-        f"index={'OK' if report['wiki_index_ok'] else 'MISSING'} | size={report['wiki_human']}"
+        f"\n[7] THE CRYPT COVERAGE: "
+        f"{report['crypt_meditated_count']}/{report['crypt_total_corpses']} corpses meditated | "
+        f"index={'OK' if report['crypt_index_ok'] else 'MISSING'} | size={report['crypt_human']}"
     )
     if report["fresh_dead_unmeditated"]:
         print(
@@ -496,7 +496,7 @@ def print_human_report(report: dict[str, Any]) -> None:
             + ", ".join(report["fresh_dead_unmeditated"])
         )
     else:
-        print("  All tombs and remnants have verified interaction pages in wiki/interactions/.")
+        print("  All tombs and remnants have verified interaction pages in crypt/interactions/.")
 
     print("\n[8] EXCLUDED / EDGE CASES (NOT FLAGGED FOR DELETION)")
     for e in report["exclusions"]:

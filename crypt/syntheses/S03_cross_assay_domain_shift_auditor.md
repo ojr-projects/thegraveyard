@@ -14,6 +14,7 @@
 | **Plasmid-junction & endogenous domain-shift failure (`STEER_31`)** | [`weft-audit`](../interactions/weft-audit.md) | `HARPE DPR` scored `+0.03425/+0.03874` in-assay (`40%` at `+17/+35` plasmid junctions), **`r = -0.0620`** on endogenous `chr8` PRO-cap |
 | **Clonal-jackpot replicate bottlenecks (`NN-RMSE` / `Rep1` CV)** | [`10_weft_dupguard`](../interactions/weft-hillclimb__10_weft_dupguard.md) | `7.67×` overdispersion in `PSERM Rep 1` (`CV 0.840 → 0.979`, `Harm-28` transfer `r = -0.025`; Hamming-1 jackpots `1,270` & `234` reads) |
 | **Sub-replicate fluctuations, differential missingness & `8`-cell parity loophole** | [`weft-scalefree`](../interactions/weft-scalefree.md) | `eqFP trial1` hit (`gap=0.00657`) collapsed in `trial2` (`0/286, p=1.0`) & `floor=0.25`; `Omicron REGN10987` (`72.3%` missing) fired `p=0.026 -> 1.0`; `U-S34` missed `δ < a/2` |
+| **Post-link noise collapse (`N7–N9`) & `DATA_QC` Regime-4 pre-filter** | [`09_scalefree_me`](../interactions/Multicollis-maximalis__09_scalefree_me.md), [`10_scalefree_sga`](../interactions/Multicollis-maximalis__10_scalefree_sga.md) | Inverse transforms (`RankINT`, `BoxCox`, `InvTrans`) exploded **`0.870–1.000`** on `N7–N9` post-link/floor nulls; `WLS-ForwardSIM` (`PRIM-17`) held **`0.010–0.037`** (`ARE 2.45×`), while clean yeast screens failed `π_floor >= 15%` / `τ >> 0` gating |
 
 ---
 
@@ -21,8 +22,8 @@
 
 Any new epistasis, variant-effect, or differential-interaction (`dd`) pipeline must pass **all 6 automated adversarial gates** implemented in Go (`PRIM-12`, `~10–16×` faster than Python):
 
-1. **Gate A — Synthetic Additive-SIM + Mixed-Scale Covariate Null (`PRIM-02`, `PRIM-13`):**
-   - Generate $y_{\text{null}} = \min(\hat g_{\text{SIM}}(\hat\phi_{\text{SIM}}) + e_{\text{perm}}, 0)$ keeping exact empirical $Z$ covariates and `R&R` sparsity. Require **`0`** family-wise rejections and **`< 5%`** residual $\Delta R^2$ fraction vs real.
+1. **Gate A — Synthetic Post-Link & Additive-SIM Nulls (`PRIM-02`, `PRIM-13`, `PRIM-17`):**
+   - Benchmark candidate models against both additive-SIM (`y_null = min(g_SIM(phi_SIM) + e_perm, 0)`) AND `N7–N9` post-link/35%-floor nulls (which expose `0.870–1.000` `RankINT`/`BoxCox` collapse vs `PRIM-17` `WLS-ForwardSIM` `0.010–0.037`), plus verify Regime-4 `DATA_QC` (`π_floor >= 15%` or `τ >> 0`) before pitching scale-free forward modeling on real cohorts.
 2. **Gate B — Asymmetric Floor-Censoring & Missingness Sweep (`PRIM-13`, `weft-scalefree` `v08`):**
    - Clone Environment A (`< 5%` censored) into synthetic Environment B (`85–90%` floor-censored on identical genotype truth) AND sweep outcome-dependent non-binder imputation (`drop` vs `uniform floor`); require **`0` BH false positives**.
 3. **Gate C — Multi-Triad (`m = 50–70`) Capacity Stress Test (`P-01`):**

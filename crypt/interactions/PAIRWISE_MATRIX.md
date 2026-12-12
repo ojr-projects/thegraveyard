@@ -1,6 +1,6 @@
-# Pairwise Graveyard Interaction & Compatibility Matrix (`wiki/interactions/PAIRWISE_MATRIX.md`)
+# Pairwise Graveyard Interaction & Compatibility Matrix (`crypt/interactions/PAIRWISE_MATRIX.md`)
 
-> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`20`** corpses (`12` tombs + `8` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S05`.
+> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`22`** corpses (`12` tombs + `10` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
 
 ---
 
@@ -27,6 +27,8 @@
 | **[`weft-hillclimb triage`](weft-hillclimb__triage_graveyard.md)** | `L03`, `L05`, `L06` | `44` pre-exec kill boundaries (`gnomAD`, `Fiber-seq`, `Z_20`, `MIMIC-IV` Berkson) | `× eccdna_investigation` + `weft-chimera` ([`S02`](../syntheses/S02_bitset_unique_repeat_stratified_longread_ecdna.md)); `× 01_nhanes_extremal` (`XH4` rules in [`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
 | **[`01_nhanes_extremal`](Multicollis-maximalis__01_nhanes_extremal.md)** | `L02`, `L05`, `L06` | `PRIM-06` (`hr_solver.py` weighted `eglearn` + 1-factor $t$-copula + Rao–Wu–Yue) | `× weft-qec` + `07_twinpeaks` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)); `× weft-hillclimb triage` (`XH4` Berkson warning) |
 | **[`07_twinpeaks`](Multicollis-maximalis__07_twinpeaks.md)** | `L01`, `L04`, `L06` | `PRIM-12` (`go1.24` `8.5–16.3×`), `PRIM-13` (`89%`-floor null), `P-01` capacity bound | `× MonoPep` + `weft-audit` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)); `× 01_nhanes_extremal` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
+| **[`09_scalefree_me`](Multicollis-maximalis__09_scalefree_me.md)** | `L01`, `L02`, `L04`, `L07` | `Null_FwdLink` dichotomy proof, `colNorms` spline fix, tetrad-clustered Wald | `× 10_scalefree_sga` (`Part A` → `PRIM-17`); `× MonoPep` + `07_twinpeaks` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)); `× weft-epidemiology` (`FAME` blocking) |
+| **[`10_scalefree_sga`](Multicollis-maximalis__10_scalefree_sga.md)** | `L01`, `L04`, `L07` | `PRIM-17` (`P-02` `WLS-ForwardSIM + E_SN`, `2.45× ARE`, `6/6` nulls calibrated) | `× 09_scalefree_me`; `× 07_twinpeaks` + `MonoPep` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)); `× weft-scalefree` |
 | **[`Multicollis triage`](Multicollis-maximalis__triage_graveyard.md)** | `L02`, `L06` | `Translate-Back Shared-Ancestor Test` (`QEC-07/08` + `v2`/`v3` forensic ledger) | `× weft-qec` (`H_8` classical parity twin); `× 07_weft_radon` (`QEC-08` bulk cell-state heterogeneity = `T07-S1/S3`) |
 
 ---

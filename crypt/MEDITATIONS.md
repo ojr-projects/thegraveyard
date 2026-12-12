@@ -1,6 +1,6 @@
-# Carbon Meditator Reflection — Wisest Lessons, Audits & New Ideas (`wiki/MEDITATIONS.md`)
+# Carbon Meditator Reflection — Wisest Lessons, Audits & New Ideas (`crypt/MEDITATIONS.md`)
 
-> Distilled from a clean-context `carbon-meditator` (`pro`) audit across all **`20`** graveyard corpses (`12` tombs + `8` remnants), [`L01`](laws/L01_monotone_curvature_and_residualization_mirages.md)–[`L06`](laws/L06_primal_vs_dual_algebra_and_domain_fit.md), [`PRIMITIVES_CATALOG.md`](PRIMITIVES_CATALOG.md), and [`S01`](syntheses/S01_burst_stratified_icu_tail_cascades.md)–[`S05`](syntheses/S05_purity_stratified_radon_rna_contacts.md). Strictly distinguishes **`[VERIFIED]`** facts in `tombs/` / `remnants/` from **`[SYNTHESIS — UNTESTED]`** proposals.
+> Distilled from a clean-context `carbon-meditator` (`pro`) audit across graveyard corpses, [`L01`](laws/L01_monotone_curvature_and_residualization_mirages.md)–[`L06`](laws/L06_primal_vs_dual_algebra_and_domain_fit.md), [`PRIMITIVES_CATALOG.md`](PRIMITIVES_CATALOG.md), and [`S01`](syntheses/S01_burst_stratified_icu_tail_cascades.md)–[`S05`](syntheses/S05_purity_stratified_radon_rna_contacts.md). Updated after absorbing [`09_scalefree_me`](interactions/Multicollis-maximalis__09_scalefree_me.md) and [`10_scalefree_sga`](interactions/Multicollis-maximalis__10_scalefree_sga.md) (`22` corpses total). Note: `Multicollis-maximalis` already promoted `S10` into active triage as **`GY-S10_HLA_FLYABILITY`** (and `S09` `ONT-SMF` / `P-02` `WLS-ForwardSIM` `[2/5]`). Strictly distinguishes **`[VERIFIED]`** facts in `tombs/` / `remnants/` from **`[SYNTHESIS — UNTESTED]`** proposals.
 
 ---
 

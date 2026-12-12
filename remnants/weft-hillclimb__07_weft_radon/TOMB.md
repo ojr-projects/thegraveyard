@@ -71,4 +71,4 @@ Rescue variable-register RNA secondary/tertiary contacts (`weft-microbe` Gate 3A
 
 ## 7. Resurrection Conditions & First Steps
 
-Reopen **only if** testing `RNAfold`-blind **non-canonical / tertiary RNA motifs** in large unaligned/high-$N$ cohorts with **purity-matched stratification** (`weft-qec` fixed-width bins applied to alignment confidence $p_{\text{aln}}$, neutralizing `T07-S1/S3`) AND denominator exclusion of base-sharing rungs (`T07-S6`). See [`wiki/syntheses/S05_purity_stratified_radon_rna_contacts.md`](../../wiki/syntheses/S05_purity_stratified_radon_rna_contacts.md).
+Reopen **only if** testing `RNAfold`-blind **non-canonical / tertiary RNA motifs** in large unaligned/high-$N$ cohorts with **purity-matched stratification** (`weft-qec` fixed-width bins applied to alignment confidence $p_{\text{aln}}$, neutralizing `T07-S1/S3`) AND denominator exclusion of base-sharing rungs (`T07-S6`). See [`crypt/syntheses/S05_purity_stratified_radon_rna_contacts.md`](../../crypt/syntheses/S05_purity_stratified_radon_rna_contacts.md).

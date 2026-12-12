@@ -1,6 +1,6 @@
-# Graveyard Meditator Wikipedia (`wiki/`)
+# The Crypt (`crypt/` — Graveyard Meditator Knowledge Base)
 
-> *Every corpse is a boundary condition on truth. Meditating on them together turns isolated failures into reusable theorems, adversarial test suites, and novel cross-domain combinations.*
+> *Every corpse is a boundary condition on truth. Meditating inside The Crypt turns isolated failures into reusable theorems, adversarial test suites, and novel cross-domain combinations.*
 
 ---
 
@@ -13,21 +13,21 @@
 
 ## 1. Fresh-Dead Interaction Queue (Priority 1)
 
-Every entry in `GRAVEYARD_MANIFEST.json` (`12` whole-repo tombs + `8` harvested track remnants = `20` corpses) must have a verified interaction page in [`wiki/interactions/`](interactions/PAIRWISE_MATRIX.md). Newly compacted tombs (`fresh_dead`) are audited first against all existing corpses.
+Every entry in `GRAVEYARD_MANIFEST.json` (`12` whole-repo tombs + `10` harvested track remnants = `22` corpses) must have a verified interaction page in [`crypt/interactions/`](interactions/PAIRWISE_MATRIX.md). Newly compacted tombs (`fresh_dead`) are audited first against all existing corpses.
 
 ### Whole-Repo Tombs (`tombs/`)
-1. **[`MonoPep`](interactions/MonoPep.md)** — Protein DMS/proteomics monotonicity, `Theorem G7b` residualization mirage & `R&R` sparsity (`FLAGGED_FOR_DELETION`)
-2. **[`chromatin-repair`](interactions/chromatin-repair.md)** — Dual-axis splits, donor-pair `N_eff` collapse & recurrent-locus mirages (`FLAGGED_FOR_DELETION`)
-3. **[`eccdna_investigation`](interactions/eccdna_investigation.md)** — `POLQ` TMEJ markers, `ecDNA` fold-back `cis`-sharding & `k=14` C-bitset (`FLAGGED_FOR_DELETION`)
+1. **[`MonoPep`](interactions/MonoPep.md)** — Protein DMS/proteomics monotonicity, `Theorem G7b` residualization mirage & `R&R` sparsity (**`DELETED_LOCAL`**, `73.84 MB` reclaimed)
+2. **[`chromatin-repair`](interactions/chromatin-repair.md)** — Dual-axis splits, donor-pair `N_eff` collapse & recurrent-locus mirages (**`DELETED_LOCAL`**, `5.42 MB` reclaimed)
+3. **[`eccdna_investigation`](interactions/eccdna_investigation.md)** — `POLQ` TMEJ markers, `ecDNA` fold-back `cis`-sharding & `k=14` C-bitset (**`DELETED_LOCAL`**, `257.85 MB` reclaimed)
 4. **[`weft-audit`](interactions/weft-audit.md)** — Calibration (`23/23` `cluster_test.py`), `Floor 1A` QR, locally saturated predictors & `HARPE` plasmid artifacts (**`DELETED_LOCAL`**, `1.77 GB` reclaimed)
-5. **[`weft-chimera`](interactions/weft-chimera.md)** — `S1-END-seq` & `PCAWG`/`Nanopore` Non-B saturation & RepeatMasker (`FLAGGED_FOR_DELETION`)
-6. **[`weft-epidemiology`](interactions/weft-epidemiology.md)** — Bacterial Tobit-LMM `HC3` clonal-censoring & WHO-panel depletion (`FLAGGED_FOR_DELETION`)
-7. **[`weft-forensics`](interactions/weft-forensics.md)** — Parked `5'↔3'` cfDNA dual-anchor, `NanoSeq` `SBS5` check & GIAB/`FinaleDB` pre-exec consolidation (`FLAGGED_FOR_DELETION`)
-8. **[`weft-microbe`](interactions/weft-microbe.md)** — `1 nt` `Rend-seq` jitter, `RNAfold` dominance & cubic G-content `dR2` mirage (`FLAGGED_FOR_DELETION`)
-9. **[`weft-qec`](interactions/weft-qec.md)** — Walsh–Hadamard parity inversion, fixed-width witness stratification, Schur profile LRT & ternary `2x3^3` IPF (`FLAGGED_FOR_DELETION`)
-10. **[`weft-ribo`](interactions/weft-ribo.md)** — Parked multi-compartment ribosome pause grammar (`Track U3` AA-vs-synonymous split); `-6..0` core succeeded in `RiboTriad` (`FLAGGED_FOR_DELETION`)
-11. **[`weft-rna`](interactions/weft-rna.md)** — Parked non-homologous RNA covariation (`WC+GU`, `GU-vs-AC`) pre-undermined by `weft-microbe` `3A/3C/1B` (`FLAGGED_FOR_DELETION`)
-12. **[`weft-scalefree`](interactions/weft-scalefree.md)** — Parked unified `04+01+06` `v0.8`: `VAL_DEV 5/7`, `VAULT_FINAL 3/5`, `CR9114 SIM-k2 = MoCHI-3S` tie, `eqFP trial2 0/286`, `U-S34` parity-dominance limit (`FLAGGED_FOR_DELETION`)
+5. **[`weft-chimera`](interactions/weft-chimera.md)** — `S1-END-seq` & `PCAWG`/`Nanopore` Non-B saturation & RepeatMasker (**`DELETED_LOCAL`**, `197.23 MB` reclaimed)
+6. **[`weft-epidemiology`](interactions/weft-epidemiology.md)** — Bacterial Tobit-LMM `HC3` clonal-censoring & WHO-panel depletion (**`DELETED_LOCAL`**, `1.88 MB` reclaimed)
+7. **[`weft-forensics`](interactions/weft-forensics.md)** — Parked `5'↔3'` cfDNA dual-anchor, `NanoSeq` `SBS5` check & GIAB/`FinaleDB` pre-exec consolidation (**`DELETED_LOCAL`**, `244 KB` reclaimed)
+8. **[`weft-microbe`](interactions/weft-microbe.md)** — `1 nt` `Rend-seq` jitter, `RNAfold` dominance & cubic G-content `dR2` mirage (**`DELETED_LOCAL`**, `5.73 MB` reclaimed)
+9. **[`weft-qec`](interactions/weft-qec.md)** — Walsh–Hadamard parity inversion, fixed-width witness stratification, Schur profile LRT & ternary `2x3^3` IPF (`FLAGGED_FOR_DELETION`, `75.10 MB`)
+10. **[`weft-ribo`](interactions/weft-ribo.md)** — Parked multi-compartment ribosome pause grammar (`Track U3` AA-vs-synonymous split); `-6..0` core succeeded in `RiboTriad` (**`DELETED_LOCAL`**, `244 KB` reclaimed)
+11. **[`weft-rna`](interactions/weft-rna.md)** — Parked non-homologous RNA covariation (`WC+GU`, `GU-vs-AC`) pre-undermined by `weft-microbe` `3A/3C/1B` (**`DELETED_LOCAL`**, `244 KB` reclaimed)
+12. **[`weft-scalefree`](interactions/weft-scalefree.md)** — Parked unified `04+01+06` `v0.8`: `VAL_DEV 5/7`, `VAULT_FINAL 3/5`, `CR9114 SIM-k2 = MoCHI-3S` tie, `eqFP trial2 0/286`, `U-S34` parity-dominance limit (**`DELETED_LOCAL`**, `8.30 MB` reclaimed)
 
 ### Harvested Track Remnants (`remnants/`)
 13. **[`weft-hillclimb__02_weft_fiber`](interactions/weft-hillclimb__02_weft_fiber.md)** — `DAF-seq` PCR dedup starvation (`N_uniq = 242–1,388`), `2.43 ms` `u64` POPCNT & Sliding-Nucleosome Leakage Theorem (`FLAGGED_FOR_DELETION`)
@@ -37,11 +37,13 @@ Every entry in `GRAVEYARD_MANIFEST.json` (`12` whole-repo tombs + `8` harvested 
 17. **[`weft-hillclimb__triage_graveyard`](interactions/weft-hillclimb__triage_graveyard.md)** — `44` pre-execution sequence & cross-domain kills (`gnomAD` short-read mirage, `Fiber-seq` depth bound, `MIMIC-IV` policy/Berkson boundaries) (`ARCHIVE_ONLY_LEDGER`)
 18. **[`Multicollis-maximalis__01_nhanes_extremal`](interactions/Multicollis-maximalis__01_nhanes_extremal.md)** — Survey-weighted Hüsler–Reiss `eglearn`, 1-factor $t$-copula super-null & outpatient Gaussianity ($\hat\nu = 22.79$) (`FLAGGED_FOR_DELETION`)
 19. **[`Multicollis-maximalis__07_twinpeaks`](interactions/Multicollis-maximalis__07_twinpeaks.md)** — Rank-2 manifold (`P-01` capacity bound), `2.6% vs 89%` asymmetric-floor null (`51` BH FPs), and Go-first `8.5–16.3×` speedup (`FLAGGED_FOR_DELETION`)
-20. **[`Multicollis-maximalis__triage_graveyard`](interactions/Multicollis-maximalis__triage_graveyard.md)** — `Translate-Back Shared-Ancestor Test` (`QEC-07` Hamming, `QEC-08` Möbius invariance, `~14` `v2`/`v3` forensic traps) (`ARCHIVE_ONLY_LEDGER`)
+20. **[`Multicollis-maximalis__09_scalefree_me`](interactions/Multicollis-maximalis__09_scalefree_me.md)** — `Bloom 2015` marginal epistasis (`Rank-INT` `1.6%` mirage, negative OOF `Δρ`), `Null_FwdLink` dichotomy & unclustered `FAME` inflation (`FLAGGED_FOR_DELETION`)
+21. **[`Multicollis-maximalis__10_scalefree_sga`](interactions/Multicollis-maximalis__10_scalefree_sga.md)** — `Costanzo 2016/2021` multiplicative saturation (`+0.58%` RMSE, `dAUPRC -0.0020`), while `Part A` validates `WLS-ForwardSIM + E_SN` (`P-02` / `PRIM-17`) (`FLAGGED_FOR_DELETION`)
+22. **[`Multicollis-maximalis__triage_graveyard`](interactions/Multicollis-maximalis__triage_graveyard.md)** — `Translate-Back Shared-Ancestor Test` (`QEC-07` Hamming, `QEC-08` Möbius invariance, `~14` `v2`/`v3` forensic traps) (`ARCHIVE_ONLY_LEDGER`)
 
 ---
 
-## 2. Verified Cross-Tomb Failure Laws (`wiki/laws/`)
+## 2. Verified Cross-Tomb Failure Laws (`crypt/laws/`)
 
 Empirical and mathematical laws verified across at least two independent dead tracks:
 
@@ -64,7 +66,7 @@ Empirical and mathematical laws verified across at least two independent dead tr
 
 ---
 
-## 4. Recombination Syntheses (`wiki/syntheses/`) `[SYNTHESIS — UNTESTED]`
+## 4. Recombination Syntheses (`crypt/syntheses/`) `[SYNTHESIS — UNTESTED]`
 
 What the graveyard's salvaged kernels could build if combined across domains:
 

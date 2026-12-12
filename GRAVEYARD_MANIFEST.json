@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T21:11:00Z",
+  "updated_at": "2026-12-12T19:15:00Z",
   "tombs": {
     "MonoPep": {
       "status": "DELETED_LOCAL",
@@ -364,6 +364,40 @@
       ],
       "one_line_verdict": "Dropped post-AUDIT 1 + pure-Go dual probe (16.21m): Epistasis-dd triggered 51 BH FPs under 89% floor null & lost to S309/Linear2D; Jenga_AnisoGP swept 5/5 sparse N=500 (0.86-0.98)."
     },
+    "Multicollis-maximalis__09_scalefree_me": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "f56bf13b1b052cab6530fbd91b54c682af496a39",
+      "source_subpath": "workspaces/09_scalefree_me",
+      "kill_date": "2026-12-12",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (1,109 segregants) & VAULT_FINAL (1,171 segregants) = 100% SEALED UNTOUCHED",
+      "source_bytes": 364640,
+      "tomb_bytes": 12944,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__09_scalefree_me/TOMB.md",
+        "remnants/Multicollis-maximalis__09_scalefree_me/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed at v0.05 on Bloom 2015: Rank-INT left only 1.6-3.3% mirage over ScaleFree-InvTrans (0/20 floor flags), all k=3 methods gave negative OOF delta-rho, while Null_FwdLink separated ForwardSIM (0.025) from all inverse links (0.33-0.36)."
+    },
+    "Multicollis-maximalis__10_scalefree_sga": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "f56bf13b1b052cab6530fbd91b54c682af496a39",
+      "source_subpath": "workspaces/10_scalefree_sga",
+      "kill_date": "2026-12-12",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (1,339 ORFs) & VAULT_FINAL (1,307 ORFs) = 100% SEALED UNTOUCHED",
+      "source_bytes": 315303,
+      "tomb_bytes": 13279,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__10_scalefree_sga/TOMB.md",
+        "remnants/Multicollis-maximalis__10_scalefree_sga/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed at v0.05 on Costanzo 2016/2021: SGA lacked lethal floors (pi<=0.0001) and f_i*f_j captured 99.4% (+0.58% RMSE, dAUPRC -0.0020); Part A validated WLS-ForwardSIM + E_SN (P-02/Theorem G7c) across 6/6 nulls."
+    },
     "Multicollis-maximalis__triage_graveyard": {
       "status": "ARCHIVE_ONLY_LEDGER",
       "deletable": false,
@@ -388,7 +422,7 @@
     },
     "Multicollis-maximalis": {
       "category": "multi_workspace_active",
-      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 07_twinpeaks, triage_graveyard) harvested into remnants/ without flagging parent repo."
+      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, triage_graveyard) harvested into remnants/ without flagging parent repo."
     },
     "weft-hillclimb": {
       "category": "multi_workspace_active",

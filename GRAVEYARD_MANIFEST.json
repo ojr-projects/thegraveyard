@@ -402,17 +402,17 @@
       "status": "ARCHIVE_ONLY_LEDGER",
       "deletable": false,
       "parent_repo": "Multicollis-maximalis",
-      "parent_head_sha": "6d5bca559a8bd2081b68b0e77f37ef8b610f5d50",
-      "source_subpath": "docs/triage/qec_to_genomics + TRIAGE.md#4",
+      "parent_head_sha": "70e7a504a9917cac57c574ac4a05dd68cedaed4c",
+      "source_subpath": "docs/triage/qec_to_genomics + docs/triage/ideation_hillclimb/{v1_lineage_log,v2_eval,v3_eval} + TRIAGE.md#4",
       "kill_date": "2026-12-11",
       "kill_category": "TRIAGE_IDEATION_GRAVEYARD",
       "vault_status": "N/A",
       "source_bytes": 39839,
-      "tomb_bytes": 4252,
+      "tomb_bytes": 7799,
       "tomb_files": [
         "remnants/Multicollis-maximalis__triage_graveyard/TOMB.md"
       ],
-      "one_line_verdict": "Ledger of QEC-07 (Hamming d=4), QEC-08 (odds-ratio/single-enhancer CRISPRi), 6 additional QEC-to-genomics Translate-Back rejections, and ~14 v2/v3 forensic kills."
+      "one_line_verdict": "Ledger of QEC-07 (Hamming d=4), QEC-08 (odds-ratio/single-enhancer CRISPRi), 6 QEC-to-genomics Translate-Back rejections, W1-C2C-04 supersession, ~14 v2/v3 forensic kills, and v1/v3 Card-Polish Illusion protocol discards."
     }
   },
   "exclusions": {

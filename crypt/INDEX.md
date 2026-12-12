@@ -39,7 +39,7 @@ Every entry in `GRAVEYARD_MANIFEST.json` (`12` whole-repo tombs + `10` harvested
 19. **[`Multicollis-maximalis__07_twinpeaks`](interactions/Multicollis-maximalis__07_twinpeaks.md)** — Rank-2 manifold (`P-01` capacity bound), `2.6% vs 89%` asymmetric-floor null (`51` BH FPs), and Go-first `8.5–16.3×` speedup (`FLAGGED_FOR_DELETION`)
 20. **[`Multicollis-maximalis__09_scalefree_me`](interactions/Multicollis-maximalis__09_scalefree_me.md)** — `Bloom 2015` marginal epistasis (`Rank-INT` `1.6%` mirage, negative OOF `Δρ`), `Null_FwdLink` dichotomy & unclustered `FAME` inflation (`FLAGGED_FOR_DELETION`)
 21. **[`Multicollis-maximalis__10_scalefree_sga`](interactions/Multicollis-maximalis__10_scalefree_sga.md)** — `Costanzo 2016/2021` multiplicative saturation (`+0.58%` RMSE, `dAUPRC -0.0020`), while `Part A` validates `WLS-ForwardSIM + E_SN` (`P-02` / `PRIM-17`) (`FLAGGED_FOR_DELETION`)
-22. **[`Multicollis-maximalis__triage_graveyard`](interactions/Multicollis-maximalis__triage_graveyard.md)** — `Translate-Back Shared-Ancestor Test` (`QEC-07` Hamming, `QEC-08` Möbius invariance, `~14` `v2`/`v3` forensic traps) (`ARCHIVE_ONLY_LEDGER`)
+22. **[`Multicollis-maximalis__triage_graveyard`](interactions/Multicollis-maximalis__triage_graveyard.md)** — `Translate-Back Shared-Ancestor Test` (`QEC-07`, `QEC-08`), `W1-C2C-04` supersession, `~14` `v2`/`v3` forensic traps & `v1`/`v3` Card-Polish Illusion (`ARCHIVE_ONLY_LEDGER`)
 
 ---
 

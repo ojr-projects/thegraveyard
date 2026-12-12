@@ -1,0 +1,61 @@
+# Deletion Queue — `thegraveyard`
+
+> **Zero Unilateral Destruction Policy:** Repositories and sub-tracks listed under **Flagged for Deletion** have been compacted into verified Minimum Effective Archives (`tombs/<repo>/` or `remnants/<id>/`) and are safe to remove locally upon Oliver's command.
+> Run `python3 scripts/scan_graveyard.py` to audit live disk sizes, tomb integrity, `HEAD` SHA drift, and [`wiki/`](wiki/INDEX.md) meditation coverage.
+
+---
+
+## 1. Flagged Repos for Deletion (`1` Repo | `75.10 MB` Reclaimable)
+
+```text
+weft-qec | 75.10 MB | /home/oliver/code/weft-qec | git@github.com:ojr-projects/weft-qec.git | tombs/weft-qec/TOMB.md
+```
+
+---
+
+## 2. Flagged Tracks for Deletion (`6` Tracks | `5.34 MB` Reclaimable)
+
+```text
+Multicollis-maximalis__07_twinpeaks       |   3.22 MB | /home/oliver/code/Multicollis-maximalis/workspaces/07_twinpeaks       | remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md
+weft-hillclimb__02_weft_fiber             |   1.08 MB | /home/oliver/code/weft-hillclimb/workspaces/02_weft_fiber             | remnants/weft-hillclimb__02_weft_fiber/TOMB.md
+weft-hillclimb__07_weft_radon             | 625 KB    | /home/oliver/code/weft-hillclimb/workspaces/07_weft_radon             | remnants/weft-hillclimb__07_weft_radon/TOMB.md [DEP: weft-repair/scripts/v03_exp_radon_apobec_hairpins.py]
+Multicollis-maximalis__01_nhanes_extremal | 440 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/01_nhanes_extremal | remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md
+weft-hillclimb__10_weft_dupguard          |   2 KB    | /home/oliver/code/weft-hillclimb/workspaces/tier2_lab/10_weft_dupguard | remnants/weft-hillclimb__10_weft_dupguard/TOMB.md
+weft-hillclimb__09_weft_snapback          |   2 KB    | /home/oliver/code/weft-hillclimb/workspaces/tier2_lab/09_weft_snapback | remnants/weft-hillclimb__09_weft_snapback/TOMB.md
+```
+
+---
+
+## 3. Already Deleted Locally (`DELETED_LOCAL` — Tombs Preserved: `11` Repos / `2.31 GB` Reclaimed)
+
+```text
+weft-audit           |   1.77 GB reclaimed | git@github.com:ojr-projects/weft-audit.git           | tombs/weft-audit/TOMB.md
+eccdna_investigation | 257.85 MB reclaimed | git@github.com:ojr-projects/eccdna_investigation.git | tombs/eccdna_investigation/TOMB.md
+weft-chimera         | 197.23 MB reclaimed | git@github.com:ojr-projects/weft-chimera.git         | tombs/weft-chimera/TOMB.md
+MonoPep              |  73.84 MB reclaimed | git@github.com:ojr-projects/MonoPep.git              | tombs/MonoPep/TOMB.md
+weft-scalefree       |   8.30 MB reclaimed | git@github.com:ojr-projects/weft-scalefree.git       | tombs/weft-scalefree/TOMB.md
+weft-microbe         |   5.73 MB reclaimed | git@github.com:ojr-projects/weft-microbe.git         | tombs/weft-microbe/TOMB.md
+chromatin-repair     |   5.42 MB reclaimed | git@github.com:ojr-projects/chromatin-repair.git     | tombs/chromatin-repair/TOMB.md
+weft-epidemiology    |   1.88 MB reclaimed | git@github.com:ojr-projects/weft-epidemiology.git    | tombs/weft-epidemiology/TOMB.md
+weft-ribo            | 244 KB reclaimed    | git@github.com:ojr-projects/weft-ribo.git            | tombs/weft-ribo/TOMB.md
+weft-forensics       | 244 KB reclaimed    | git@github.com:ojr-projects/weft-forensics.git       | tombs/weft-forensics/TOMB.md
+weft-rna             | 244 KB reclaimed    | git@github.com:ojr-projects/weft-rna.git             | tombs/weft-rna/TOMB.md
+```
+
+---
+
+## 4. Archive-Only Triage Ledgers (Non-Directory Remnants)
+
+```text
+Multicollis-maximalis__triage_graveyard | 39 KB -> 4 KB | remnants/Multicollis-maximalis__triage_graveyard/TOMB.md
+weft-hillclimb__triage_graveyard        | 15 KB -> 5 KB | remnants/weft-hillclimb__triage_graveyard/TOMB.md
+```
+
+---
+
+## 5. Pending Compaction & Exclusions
+
+- **Pending Compaction:** `0` uncompacted whole-repo targets and `0` unharvested sub-workspace kill/parked tracks.
+- **Excluded / Active Parents (NOT Flagged for Whole-Repo Deletion):**
+  - `weft-phase` (`1.44 GB`, `partial_kill`): Claim B (`S_cross`) killed; Claim A (`WEFT-Phase-MC`) passed `AUDIT 3` with an active manuscript.
+  - `Multicollis-maximalis` & `weft-hillclimb` (`multi_workspace_active`): Active multi-workspace repos whose dead/parked tracks live in §2 & §4 above.

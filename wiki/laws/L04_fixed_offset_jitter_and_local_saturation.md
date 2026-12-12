@@ -1,0 +1,41 @@
+# Law L04 — Fixed-Offset Jitter, Markov-Buffer Blindness & Local Saturation
+
+> **Statement:** Biological motifs with `>= 1 bp` positional jitter defeat fixed-grid sequence statistics (`WEFT` fixed-offset), yet naively softening them via `LOO-Boltzmann` anti-diagonal alignment either (a) **self-blinds** short motifs (`2–6 bp`) when `markov_buf = 3`, or (b) merely rediscovers canonical structures **already saturated** by textbook thermodynamics (`RNAfold`, `DNAfold`) and pretrained deep models (`Puffin`, `ProCapNet`, `MoCHI`, `Pangolin`, `Jenga_AnisoGP`).
+
+---
+
+## 1. The Three-Way Squeeze (`[VERIFIED]`)
+
+```
+Fixed-offset WEFT        (0 bp tolerance)  ──▶ Shattered by ±1–3 bp jitter (Rend-seq, SNOWMAN, Delly)
+Too-wide LOO buffer      (markov_buf = 3)  ──▶ Self-blinds 2–6 bp biology (Polθ snap-back helpers = 0.00!)
+Large/clean stems        (>= 7–8 bp)       ──▶ Already owned by RNAfold / DNAfold / Puffin / MoCHI / GP
+```
+
+---
+
+## 2. Verified Evidence Across the Graveyard (`[VERIFIED]`)
+
+### A. Jitter Destroys Fixed-Offset Operators
+- **[`weft-microbe`](../interactions/weft-microbe.md) (`3A`, *E. coli* `Rend-seq`):** Fixed-offset terminator hairpin operator scored `T_comp p_adj = 0.0859` (vs `3-mer+GC AUC = 0.7173`) due to `±1–3 nt` cleavage/terminator register jitter relative to transcript 3' ends. Meanwhile `weft-hillclimb triage` (`05_weft_ribo`) had to abandon downstream `+12..+36 nt` mRNA scanning because ribosome footprint jitter smears phases.
+- **[`chromatin-repair`](../interactions/chromatin-repair.md):** `SNOWMAN` BEDPE breakpoints carried **`±1–3 bp` alignment uncertainty** across repeat/MH junctions.
+
+### B. `markov_buf = 3` Self-Blinds Short Stems (`2–6 bp`)
+- **[`09_weft_snapback`](../interactions/weft-hillclimb__09_weft_snapback.md):** Real Polθ snap-back fold-back primers are `m = 2–4 bp` (at most `5–6 bp`). With `markov_buf = 3` excluding nearby helper rungs from biasing alignment, expected helper rungs = **`0.00`** for `m <= 3` and **`0.50`** for `m = 4`. Across `±60 bp` ($K_c = 60\text{–}120$ registers), `LOO-Radon` delivers `Z = 0.00–0.34` (`<= 0.15` even for `6 bp + 2 mm + bulge` at `N = 20,000/arm`), swamped by `66.8` exact `3-bp`, `16.0` exact `4-bp`, and `140.7` `6-bp <= 2-mm` random hairpins per `100 bp` flank! Meanwhile, `DNAfold` owns any stem `>= 8 bp`.
+
+### C. Local & Canonical Saturation by Existing SOTA
+| Corpse | Target & Model Tested | Exact Incumbent Saturation Result |
+|---|---|---|
+| **[`07_weft_radon`](../interactions/weft-hillclimb__07_weft_radon.md)** | *E. coli* `cUUCGg` tetraloops (`Rend-seq`), *B. subtilis* `ΔnusA`, `Mikl` PRF | 6-mer regex `CU[ACGU]CGG` (`FG 91/1348 vs BG 28/1348`, `p=2.7e-9`), 10-line perfect stem (`G²_D3 = 47.7–82.7`), and `RNAfold`-MFE (`50.2–66.4`) beat/matched `LOO-Radon` (`46.56–75.86`); `ΔnusA` `LOO-Radon` added **`ΔR² = -0.0113`**; `B. subtilis GU-vs-AC` collapsed (`+2.64 → +0.95, p=0.172`). |
+| **[`weft-microbe`](../interactions/weft-microbe.md)** | *B. subtilis* `3C` `RNAfold` residual | `dR2 = -0.01508` below `RNAfold`. |
+| **[`weft-audit`](../interactions/weft-audit.md)** | `Pangolin` GTEx SpliceMap; `Baymer` `1000G chr22 v2`; `HARPE` interior vs `Puffin` | `Pangolin` locally saturated (`Booster dR2 = 0.00000 / -0.00005` on `±20 bp`, `-0.00028 / -0.00016` on `±100 bp`); `Baymer` `+0.000557 < 0.002` bits/site (`Floor1_share = 0.2077`); `HARPE` `96%+` shared with `Puffin`/`ProCapNet` (`r=0.9588`). |
+| **[`07_twinpeaks`](../interactions/Multicollis-maximalis__07_twinpeaks.md)** | Combinatorial DMS `d<=3 → d>=5` & sparse `N=500` & 3D contacts | `1D MoCHI-2S`/`LANTERN-RBF` matched 3D contacts (`p=1e-15..2.5e-22`), `LANTERN` beat `MonoRank2` `10/10` (`CH65`) & `9/10` (`CR9114`), `Jenga_AnisoGP` swept **`5/5`** `N=500` (`R² = 0.8604–0.9814`) and won/tied `6/7` extrapolation tasks. |
+| **[`weft-scalefree`](../interactions/weft-scalefree.md)** | `CR9114 H3` (`SIM-k2` vs `MoCHI-3S Joint`) | `SIM-k2 OOF R² = 0.97482` beat `MoCHI-2S` (`+0.00982`) & `vcregression` (`+0.02791`), **but tied converged 2-trait `MoCHI-3S Joint` (`0.97500`, `Δ = -0.00018`, `2/5+` folds)** across `DEV`, `VAL_DEV`, and `VAULT_FINAL`. *(Also `[CONFIRMED]` pre-execution parking of [`weft-ribo`](../interactions/weft-ribo.md) `+12..+35 nt` & [`weft-rna`](../interactions/weft-rna.md)!) | `[CONFIRMED]` |
+
+---
+
+## 3. Escape Routes (`[VERIFIED]` + `[SYNTHESIS — UNTESTED]`)
+
+1. **`[VERIFIED]` Where Geometry Is Anchored (`1D`, not `2D`):** Anchor `j ≈ 0` at `3'-OH` (`09_weft_snapback` → `1D` banded SW) or pin `c ∈ {-2, -3}` for `APOBEC3A` `s=3,4` loops (`S02`).
+2. **`[VERIFIED]` Rigid vs. Non-Canonical Boundary (`08_weft_spacer`):** Type I RM spacers are fixed per `HsdS` allele (`0-bp` jitter → rigid `WEFT` wins), whereas canonical hairpins (`0 bp` or `±1 bp`) belong to `RNAfold`.
+3. **`[SYNTHESIS — UNTESTED]`:** Reserve softened `2D` `LOO-Radon` **strictly** for `RNAfold`-blind **non-canonical / tertiary** base-pairings (`G·A` sheared, pseudoknot long-range interactions) under purity stratification (`S05`).

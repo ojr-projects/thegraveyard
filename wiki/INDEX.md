@@ -1,0 +1,78 @@
+# Graveyard Meditator Wikipedia (`wiki/`)
+
+> *Every corpse is a boundary condition on truth. Meditating on them together turns isolated failures into reusable theorems, adversarial test suites, and novel cross-domain combinations.*
+
+---
+
+## Epistemic Tagging Standard
+
+- **`[VERIFIED]`** — Directly measured, proved, or observed in compacted repo code, audit reports, or tomb files (`tombs/*/TOMB.md`, `remnants/*/TOMB.md`). Always cites the source tomb/remnant and exact metrics or symbol names.
+- **`[SYNTHESIS — UNTESTED]`** — Cross-tomb structural induction, proposed method combination, or experimental hypothesis deduced by meditating on multiple corpses. Marked explicitly as unbuilt and unexecuted until falsified or built.
+
+---
+
+## 1. Fresh-Dead Interaction Queue (Priority 1)
+
+Every entry in `GRAVEYARD_MANIFEST.json` (`12` whole-repo tombs + `8` harvested track remnants = `20` corpses) must have a verified interaction page in [`wiki/interactions/`](interactions/PAIRWISE_MATRIX.md). Newly compacted tombs (`fresh_dead`) are audited first against all existing corpses.
+
+### Whole-Repo Tombs (`tombs/`)
+1. **[`MonoPep`](interactions/MonoPep.md)** — Protein DMS/proteomics monotonicity, `Theorem G7b` residualization mirage & `R&R` sparsity (`FLAGGED_FOR_DELETION`)
+2. **[`chromatin-repair`](interactions/chromatin-repair.md)** — Dual-axis splits, donor-pair `N_eff` collapse & recurrent-locus mirages (`FLAGGED_FOR_DELETION`)
+3. **[`eccdna_investigation`](interactions/eccdna_investigation.md)** — `POLQ` TMEJ markers, `ecDNA` fold-back `cis`-sharding & `k=14` C-bitset (`FLAGGED_FOR_DELETION`)
+4. **[`weft-audit`](interactions/weft-audit.md)** — Calibration (`23/23` `cluster_test.py`), `Floor 1A` QR, locally saturated predictors & `HARPE` plasmid artifacts (**`DELETED_LOCAL`**, `1.77 GB` reclaimed)
+5. **[`weft-chimera`](interactions/weft-chimera.md)** — `S1-END-seq` & `PCAWG`/`Nanopore` Non-B saturation & RepeatMasker (`FLAGGED_FOR_DELETION`)
+6. **[`weft-epidemiology`](interactions/weft-epidemiology.md)** — Bacterial Tobit-LMM `HC3` clonal-censoring & WHO-panel depletion (`FLAGGED_FOR_DELETION`)
+7. **[`weft-forensics`](interactions/weft-forensics.md)** — Parked `5'↔3'` cfDNA dual-anchor, `NanoSeq` `SBS5` check & GIAB/`FinaleDB` pre-exec consolidation (`FLAGGED_FOR_DELETION`)
+8. **[`weft-microbe`](interactions/weft-microbe.md)** — `1 nt` `Rend-seq` jitter, `RNAfold` dominance & cubic G-content `dR2` mirage (`FLAGGED_FOR_DELETION`)
+9. **[`weft-qec`](interactions/weft-qec.md)** — Walsh–Hadamard parity inversion, fixed-width witness stratification, Schur profile LRT & ternary `2x3^3` IPF (`FLAGGED_FOR_DELETION`)
+10. **[`weft-ribo`](interactions/weft-ribo.md)** — Parked multi-compartment ribosome pause grammar (`Track U3` AA-vs-synonymous split); `-6..0` core succeeded in `RiboTriad` (`FLAGGED_FOR_DELETION`)
+11. **[`weft-rna`](interactions/weft-rna.md)** — Parked non-homologous RNA covariation (`WC+GU`, `GU-vs-AC`) pre-undermined by `weft-microbe` `3A/3C/1B` (`FLAGGED_FOR_DELETION`)
+12. **[`weft-scalefree`](interactions/weft-scalefree.md)** — Parked unified `04+01+06` `v0.8`: `VAL_DEV 5/7`, `VAULT_FINAL 3/5`, `CR9114 SIM-k2 = MoCHI-3S` tie, `eqFP trial2 0/286`, `U-S34` parity-dominance limit (`FLAGGED_FOR_DELETION`)
+
+### Harvested Track Remnants (`remnants/`)
+13. **[`weft-hillclimb__02_weft_fiber`](interactions/weft-hillclimb__02_weft_fiber.md)** — `DAF-seq` PCR dedup starvation (`N_uniq = 242–1,388`), `2.43 ms` `u64` POPCNT & Sliding-Nucleosome Leakage Theorem (`FLAGGED_FOR_DELETION`)
+14. **[`weft-hillclimb__07_weft_radon`](interactions/weft-hillclimb__07_weft_radon.md)** — `LOO-Radon`, `T07-S1/S3` partial-alignment mixture mirage & `T07-S6` base-sharing normalizer bias (`FLAGGED_FOR_DELETION`)
+15. **[`weft-hillclimb__09_weft_snapback`](interactions/weft-hillclimb__09_weft_snapback.md)** — `markov_buf=3` self-blinding math & `1D` `3'-OH`-anchored Smith–Waterman routing (`FLAGGED_FOR_DELETION`)
+16. **[`weft-hillclimb__10_weft_dupguard`](interactions/weft-hillclimb__10_weft_dupguard.md)** — Fiber $L_{\text{eff}} D_{\text{KL}} / \ln N$ identifiability chasm & combinatorial duplicate jackpots (`FLAGGED_FOR_DELETION`)
+17. **[`weft-hillclimb__triage_graveyard`](interactions/weft-hillclimb__triage_graveyard.md)** — `44` pre-execution sequence & cross-domain kills (`gnomAD` short-read mirage, `Fiber-seq` depth bound, `MIMIC-IV` policy/Berkson boundaries) (`ARCHIVE_ONLY_LEDGER`)
+18. **[`Multicollis-maximalis__01_nhanes_extremal`](interactions/Multicollis-maximalis__01_nhanes_extremal.md)** — Survey-weighted Hüsler–Reiss `eglearn`, 1-factor $t$-copula super-null & outpatient Gaussianity ($\hat\nu = 22.79$) (`FLAGGED_FOR_DELETION`)
+19. **[`Multicollis-maximalis__07_twinpeaks`](interactions/Multicollis-maximalis__07_twinpeaks.md)** — Rank-2 manifold (`P-01` capacity bound), `2.6% vs 89%` asymmetric-floor null (`51` BH FPs), and Go-first `8.5–16.3×` speedup (`FLAGGED_FOR_DELETION`)
+20. **[`Multicollis-maximalis__triage_graveyard`](interactions/Multicollis-maximalis__triage_graveyard.md)** — `Translate-Back Shared-Ancestor Test` (`QEC-07` Hamming, `QEC-08` Möbius invariance, `~14` `v2`/`v3` forensic traps) (`ARCHIVE_ONLY_LEDGER`)
+
+---
+
+## 2. Verified Cross-Tomb Failure Laws (`wiki/laws/`)
+
+Empirical and mathematical laws verified across at least two independent dead tracks:
+
+| Law | Title | Core Failure / Invariant | Proven Across |
+|---|---|---|---|
+| **[L01](laws/L01_monotone_curvature_and_residualization_mirages.md)** | Monotone Curvature, Residualization & Asymmetric-Floor Mirages | Two-stage residualization (`G7b`), raw-scale G-drift, or differential floor censoring (`2.6% vs 89%`) fabricate $3.5\text{–}8.0\times$ / `51`-FP epistasis | `MonoPep`, `07_twinpeaks`, `weft-microbe`, `weft-audit`, `17_weft_mirages` |
+| **[L02](laws/L02_alignment_and_mixture_confounding.md)** | Alignment, Mixture & Population-Structure Confounding | Partial-alignment mixtures (`T07-S1/S3`), bulk heterogeneity (`QEC-08`), clonal LD (`weft-epidemiology`), and cross-donor locus stacking | `07_weft_radon`, `chromatin-repair`, `weft-epidemiology`, `Multicollis triage`, `weft-qec` |
+| **[L03](laws/L03_physical_null_decoy_and_mappability_trap.md)** | Physical Null, Decoy & Mappability Saturation Trap | Standard mappability (`umap k50==1.0`) passes `14-20 bp` shards & Illumina Non-B stalls (`12.8×` FP inflation); synthetic/plasmid assays fail endogenous transfer | `eccdna_investigation`, `weft-audit`, `weft-chimera`, `weft-hillclimb triage`, `MonoPep` |
+| **[L04](laws/L04_fixed_offset_jitter_and_local_saturation.md)** | Fixed-Offset Jitter, Markov-Buffer Blindness & Local Saturation | `±1–3 bp` jitter breaks fixed grids; `markov_buf=3` blinds `2–6 bp` stems; SOTA deep models already saturate clean local motifs | `weft-microbe`, `07_weft_radon`, `09_weft_snapback`, `weft-audit`, `chromatin-repair` |
+| **[L05](laws/L05_power_and_effective_n_collapse.md)** | Power & Effective-$N$ Collapse Under Stratification | Splitting/matching/LD collapses $N_{\text{eff}}$ (`7.12` donors, `0.483` clades, `1` backbone, `0.02%` `R&R` squares, `0` bursts) even at huge nominal $N$ | `chromatin-repair`, `weft-epidemiology`, `weft-qec`, `MonoPep`, `07_weft_radon`, `weft-hillclimb triage` |
+| **[L06](laws/L06_primal_vs_dual_algebra_and_domain_fit.md)** | Primal vs. Dual Algebra, Rediscovery & Domain Geometry Fit | `H_8` Walsh–Hadamard, Möbius inversion, and Hamming codes are dual twins of classical stats; matching 1D vs 2D vs continuous geometry beats brute force | `weft-qec`, `09_weft_snapback`, `Multicollis triage`, `10_weft_dupguard`, `01_nhanes_extremal`, `07_twinpeaks` |
+
+---
+
+## 3. Salvaged Primitives & Pairwise Compatibility
+
+- **[Carbon Meditator Deep Reflection (`MEDITATIONS.md`)](MEDITATIONS.md)** — Clean-context (`pro`) audit of all 20 corpses: candidate behavioral laws `L07`–`L08` (Confirmatory Theater & Instrument Trap), `L01`/`L04`/`L05`/`L03` refinements, adversarial stress-test of `S01`–`S05`, and 5 new cross-tomb proposals (`S06`–`S10`).
+- **[Salvaged Primitives Catalog](PRIMITIVES_CATALOG.md)** — Verified, drop-in mathematical operators, calibrated null tests, C/Go kernels, and adversarial unit tests harvested from dead repos.
+- **[Pairwise Interaction & Collision Matrix](interactions/PAIRWISE_MATRIX.md)** — Cross-mapping which corpse provides an exact antidote for another corpse's fatal failure mode.
+
+---
+
+## 4. Recombination Syntheses (`wiki/syntheses/`) `[SYNTHESIS — UNTESTED]`
+
+What the graveyard's salvaged kernels could build if combined across domains:
+
+| ID | Synthesis | Parents Combined | Target & Hypothesis |
+|---|---|---|---|
+| **[S01](syntheses/S01_burst_stratified_icu_tail_cascades.md)** | Acuity-Stratified Extremal Tail Cascades in Acute ICU Data | `01_nhanes_extremal` (`hr_solver.py`) × `weft-qec` (fixed-width distant witness strat.) × `07_twinpeaks` (`89%`-floor null) | Overcome outpatient Gaussianity ($\hat\nu=22.79$) and Berkson/acuity collider bias to isolate genuine multi-organ failure cascades in `eICU` (local `MIMIC-IV`) |
+| **[S02](syntheses/S02_bitset_unique_repeat_stratified_longread_ecdna.md)** | Bitset-Unique + Repeat-Stratified Long-Read `POLQ` & Fold-Back Caller | `eccdna_investigation` (`k=14` C-bitset, 4-part shard) × `weft-chimera` (3-mer/RepeatMasker) × `09_weft_snapback` (`1D` SW) × `weft-audit` (`Floor 1A` QR) | Disentangle true `ecDNA` fold-back palindromes from `cis`-shattering (`68%`) and `POLQ`-KO-persistent artifacts on HiFi/ONT |
+| **[S03](syntheses/S03_cross_assay_domain_shift_auditor.md)** | Unified Cross-Assay Domain-Shift & Epistasis Mirage Auditor | `weft-audit` (`cluster_test.py`, `STEER_31`) × `MonoPep` (`Theorem G7b` CR3) × `07_twinpeaks` (`89%`-floor null, `P-01`) × `10_weft_dupguard` | Benchmark suite certifying epistasis/variant models against residualization leakage, asymmetric floor censoring, plasmid-junction artifacts, and clonal jackpots |
+| **[S04](syntheses/S04_ternary_log_link_nanopore_mod_auditor.md)** | Ternary-State & Log-Link Stratified Single-Molecule / Nanopore Mod Auditor | `weft-qec` (`{0,1,leaked}` `2x3^3` IPF + Schur LRT) × `weft-microbe` (log-additive G-drift) × `10_weft_dupguard` (PCR fiber valley) | Eliminate base-composition epistasis mirages (`R²=0.457`) and indeterminate/skipped basecalls in `ONT` mod & `DAF-seq` co-accessibility |
+| **[S05](syntheses/S05_purity_stratified_radon_rna_contacts.md)** | Purity-Stratified Base-Exclusive `LOO-Radon` for Non-Canonical RNA Contacts | `07_weft_radon` (`radon_v03_engine.py`, Amari `H_2`) × `weft-qec` (collider-free bin stratification) × `weft-microbe` (`Rend-seq` jitter tolerances) | Neutralize `T07-S1/S3` partial-alignment mixtures (`12–73%` FP) and `T07-S6` normalizer bias to test non-homologous `RNAfold`-blind RNA ensembles (`Rfam` killed per [`MEDITATIONS.md`](MEDITATIONS.md)) |
+| **[S06–S10](MEDITATIONS.md#3-five-new-cross-tomb-recombinations-s06s10-synthesis--untested)** | Five New Carbon-Meditator Recombinations | `weft-forensics`, `weft-ribo`, `chromatin-repair`, `weft-scalefree`, `02_weft_fiber`, `MonoPep` × `weft-qec`, `weft-audit`, `07_twinpeaks` | `5'↔3'` cfDNA coupling (`S06`), `AA vs syn\|AA` Ribo `dd` (`S07`), `4×4` nucleosome `XR vs CPD` (`S08`), phase-masked `{0,1,L}` `ONT-SMF` (`S09`), & `95`-allele HLA MS-flyability deconvolution (`S10`) |

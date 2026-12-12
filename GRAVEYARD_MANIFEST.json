@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11T21:11:00Z",
+  "tombs": {
+    "MonoPep": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "fe30b402d39bcaab5c5a2b12ada13d45bc7e2170",
+      "head_date": "2026-12-11T19:02:05+00:00",
+      "kill_date": "2026-12-11",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "deleted_local_at": "2026-12-11T21:08:00Z",
+      "remote_url": "git@github.com:ojr-projects/MonoPep.git",
+      "kill_category": "CONFIRMATORY_PARKED",
+      "vault_status": "VAL_DEV & VAULT_FINAL spent (AUDIT 2-3 PASS; 8/8 SHA256 intact); post-M6.5 additive-null audit killed biological epistasis claim",
+      "source_bytes": 77426116,
+      "tomb_bytes": 31937,
+      "compression_ratio": 2424.3,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/MonoPep/TOMB.md",
+        "tombs/MonoPep/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Additive-null audit showed 58% of Hs_DPP4's +0.0095 residual pairwise signal was fabricated by two-stage residualization leakage + mixed-scale GN early stopping; DO NOT CITE MonoPep_manuscript.pdf."
+    },
+    "chromatin-repair": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "a40f8b9c04d242f5c051c1b4f5b4ca5dc688446d",
+      "head_date": "2026-12-06T10:29:08+00:00",
+      "kill_date": "2026-12-06",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "deleted_local_at": "2026-12-11T21:08:00Z",
+      "remote_url": "git@github.com:ojr-projects/chromatin-repair.git",
+      "kill_category": "FAST_KILL_GATE0",
+      "vault_status": "VAL_DEV = 100% SEALED | VAULT_FINAL = 100% SEALED (including HMF VAULT_FINAL for chromatin axis)",
+      "source_bytes": 5684276,
+      "tomb_bytes": 19663,
+      "compression_ratio": 289.1,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/chromatin-repair/TOMB.md",
+        "tombs/chromatin-repair/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Clean DEV-only Gate 0 fast-kill ($0 AWS): neither TMEJ vs c-NHEJ / ecDNA (Arm A) nor REV1 SBS13 C>G vs SBS2 C>T (Arm B) showed replicable 10.3-bp rotational or translational divergence."
+    },
+    "eccdna_investigation": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "173eb88756fb4e0fb9addcefa35ae61afa25b716",
+      "head_date": "2026-12-11T10:48:26+00:00",
+      "kill_date": "2026-12-11",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "deleted_local_at": "2026-12-11T21:10:51Z",
+      "remote_url": "git@github.com:ojr-projects/eccdna_investigation.git",
+      "kill_category": "CONFIRMATORY_PARKED",
+      "vault_status": "VAL_DEV & PCAWG/HMF VAULT_FINAL spent (v0.5.4 AUDIT 3 + v0.6.1 AUDIT 4 Option B); Steer 31 pre-DAR crosswalk required",
+      "source_bytes": 270375337,
+      "tomb_bytes": 34513,
+      "compression_ratio": 7834.0,
+      "dirty_files_captured": [
+        "manuscript/juncmech_review_reflections.md"
+      ],
+      "tomb_files": [
+        "tombs/eccdna_investigation/TOMB.md",
+        "tombs/eccdna_investigation/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "DEV 4-part shard test proved 68.0% (70/103) of Option B intra-amplicon insertions are breakpoint-proximal genomic shards (p=2.20e-37), leaving only 12/103 unbroken unique candidates."
+    },
+    "weft-audit": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "66a6621c1830de507f3a666f2e7a8caef36cbb36",
+      "head_date": "2026-12-04T09:05:48+00:00",
+      "kill_date": "2026-12-04",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "deleted_local_at": "2026-12-11T20:23:52Z",
+      "remote_url": "git@github.com:ojr-projects/weft-audit.git",
+      "kill_category": "FAST_KILL_CP1",
+      "vault_status": "VAL_DEV = 100% SEALED | VAULT_FINAL = 100% SEALED (24/24 SHA256 OK; 0 GSE296340 or Tier-2 files)",
+      "source_bytes": 1898642393,
+      "tomb_bytes": 25151,
+      "compression_ratio": 75489.7,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-audit/TOMB.md",
+        "tombs/weft-audit/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "CP0b calibration passed 23/23, but CP1-T1 Gate B passed 1/3 (#1 Pangolin saturated, #2 Baymer +0.000557 < 0.002 bits/site, #3 HARPE failed Steer 31 endogenous transfer r=-0.062/-0.045)."
+    },
+    "weft-chimera": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "f80dc4b79b5e628d47f66e1a5eb60b906027b453",
+      "head_date": "2026-12-04T09:16:53+00:00",
+      "kill_date": "2026-12-01",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "deleted_local_at": "2026-12-11T21:10:51Z",
+      "remote_url": "git@github.com:ojr-projects/weft-chimera.git",
+      "kill_category": "FAST_KILL_CP1",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED & UNTOUCHED (5/5 SHA256 OK; TCGA tarball & Mouse CircleBase V2 untouched)",
+      "source_bytes": 206807641,
+      "tomb_bytes": 18168,
+      "compression_ratio": 11383.1,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-chimera/TOMB.md",
+        "tombs/weft-chimera/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Clean CP1 fast-kill ($0 AWS): S1-END-seq saturated with 0 anti-diagonal enrichment (repeat-driven), PCAWG HRD vs HRP null (0 FWER<0.01), and GSE292750 eccDNA dd null (p=0.90)."
+    },
+    "weft-epidemiology": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "4b6644cfa5f435a6255ce8e6515a145844d9d97a",
+      "head_date": "2026-12-02T19:14:50+00:00",
+      "kill_date": "2026-12-02",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "deleted_local_at": "2026-12-11T21:08:00Z",
+      "remote_url": "git@github.com:ojr-projects/weft-epidemiology.git",
+      "kill_category": "FAST_KILL_CP0",
+      "vault_status": "VAULT_FINAL = SEALED — NEVER OPENED (M. tb vault IDs used MIC-blind for <=50-SNP split only; N. gonorrhoeae non-US IDs untouched)",
+      "source_bytes": 1969174,
+      "tomb_bytes": 18709,
+      "compression_ratio": 105.3,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-epidemiology/TOMB.md",
+        "tombs/weft-epidemiology/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed at CP0: Tobit-LMM Gate 1 failed (synthetic raw FWER 0.538, only 7/100 M. tb neutral panels exist) and clonal blocking/censoring aborted 0/5 GISP & 0/3 primary M. tb Gate-3 controls."
+    },
+    "weft-forensics": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "e22a980de0aa5f662c96aae08721af40702250d1",
+      "head_date": "2026-12-02T19:44:50+00:00",
+      "kill_date": "2026-12-02",
+      "compacted_at": "2026-12-11T20:42:00Z",
+      "deleted_local_at": "2026-12-11T21:08:00Z",
+      "remote_url": "git@github.com:ojr-projects/weft-forensics.git",
+      "kill_category": "PARKED_CONSOLIDATED",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED UNOPENED (0 CP0/CP1 code run)",
+      "source_bytes": 250037,
+      "tomb_bytes": 7217,
+      "compression_ratio": 34.6,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-forensics/TOMB.md",
+        "tombs/weft-forensics/PARKED.md"
+      ],
+      "one_line_verdict": "Parked & folded into weft-audit (2026-12-02): GIAB BAM streaming risked repeating weft-microbe Arm 1B homopolymer quirks; FinaleDB batch-confounded; Petljak dUNG biology evolved into weft-repair."
+    },
+    "weft-microbe": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "90d447e84d5cd8e9d917c46db09a943153f9b719",
+      "head_date": "2026-12-02T15:52:19+00:00",
+      "kill_date": "2026-12-02",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "deleted_local_at": "2026-12-11T21:08:00Z",
+      "remote_url": "git@github.com:ojr-projects/weft-microbe.git",
+      "kill_category": "FAST_KILL_CP1",
+      "vault_status": "VAULT_FINAL = SEALED — NEVER OPENED (BC/kp untouched, GSE95211 vault species never extracted, B. subtilis mod 5 in {3,4} blocked)",
+      "source_bytes": 6005790,
+      "tomb_bytes": 17549,
+      "compression_ratio": 342.2,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-microbe/TOMB.md",
+        "tombs/weft-microbe/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Closed at CP1: Gate 3 hard-killed (RNA terminator jitter & negative RNAfold dR2), Arm 1A failed (2/3 internal spacer hits, 0 outer-flank), Arm 1B closed (log-additive G-count scale drift R2=0.457)."
+    },
+    "weft-qec": {
+      "status": "FLAGGED_FOR_DELETION",
+      "head_sha": "04dfaf45e2ba058fc201964537c6d2dc283cf59a",
+      "head_date": "2026-12-11T11:48:35+00:00",
+      "kill_date": "2026-12-11",
+      "compacted_at": "2026-12-11T20:25:00Z",
+      "remote_url": "git@github.com:ojr-projects/weft-qec.git",
+      "kill_category": "STRATEGIC_PARKED",
+      "vault_status": "DEV/VAL_DEV/VAULT_FINAL (Willow 105Q) spent + OOD Sycamore/72Q d29 rep + R6; 72Q surface-code set1/set2 = 100% SEALED; 21/21 SHA256 intact",
+      "source_bytes": 78750387,
+      "tomb_bytes": 23101,
+      "compression_ratio": 3409.0,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-qec/TOMB.md",
+        "tombs/weft-qec/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Parked as archived technical note: parity-moment inversion independently exists in 2022-2026 QEC literature (max |dp| = 1.34e-5), real Willow/Sycamore runs are burst-sparse, and R6 decoding gain (-0.23%) is modest."
+    },
+    "weft-ribo": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "310ede800043a081ae3284d608af9e8e9e8b800f",
+      "head_date": "2026-12-02T19:44:48+00:00",
+      "kill_date": "2026-12-02",
+      "compacted_at": "2026-12-11T20:42:00Z",
+      "deleted_local_at": "2026-12-11T21:08:00Z",
+      "remote_url": "git@github.com:ojr-projects/weft-ribo.git",
+      "kill_category": "PARKED_CONSOLIDATED",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED UNOPENED (0 CP0/CP1 code run)",
+      "source_bytes": 250091,
+      "tomb_bytes": 6419,
+      "compression_ratio": 39.0,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-ribo/TOMB.md",
+        "tombs/weft-ribo/PARKED.md"
+      ],
+      "one_line_verdict": "Parked & folded into weft-audit Habitat #6 (2026-12-02): downstream +12..+35 nt hairpins failed jitter/ACF checks (weft-microbe 3A/3B), while upstream -6..0 codon core later succeeded in RiboTriad."
+    },
+    "weft-rna": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "4c8ffac4a6184f6227de6636bdccc372eade49f1",
+      "head_date": "2026-12-02T19:44:46+00:00",
+      "kill_date": "2026-12-02",
+      "compacted_at": "2026-12-11T20:42:00Z",
+      "deleted_local_at": "2026-12-11T21:08:00Z",
+      "remote_url": "git@github.com:ojr-projects/weft-rna.git",
+      "kill_category": "PARKED_CONSOLIDATED",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED UNOPENED (0 CP0/CP1 code run)",
+      "source_bytes": 249562,
+      "tomb_bytes": 6792,
+      "compression_ratio": 36.7,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-rna/TOMB.md",
+        "tombs/weft-rna/PARKED.md"
+      ],
+      "one_line_verdict": "Parked & folded into weft-audit Habitats #1 & #6 (2026-12-02): weft-microbe 3A/3C/1B undercut fixed-offset RNA hairpins & RNAfold residuals pre-CP0 (later confirmed by 07_weft_radon)."
+    },
+    "weft-scalefree": {
+      "status": "DELETED_LOCAL",
+      "head_sha": "76ab3b01e11971b36838a264b8fcb6a4fe577b9f",
+      "head_date": "2026-12-10T00:00:32+00:00",
+      "kill_date": "2026-12-08",
+      "compacted_at": "2026-12-11T20:42:00Z",
+      "deleted_local_at": "2026-12-11T21:10:51Z",
+      "remote_url": "git@github.com:ojr-projects/weft-scalefree.git",
+      "kill_category": "PARKED_ARCHIVED",
+      "vault_status": "VAL_DEV & VAULT_FINAL CONSUMED (all_primary_pass=False; VAL_DEV 5/7, VAULT_FINAL 3/5); Pool B untouched",
+      "source_bytes": 8700265,
+      "tomb_bytes": 28576,
+      "compression_ratio": 304.5,
+      "dirty_files_captured": [],
+      "tomb_files": [
+        "tombs/weft-scalefree/TOMB.md",
+        "tombs/weft-scalefree/AUDIT_STATE.md"
+      ],
+      "one_line_verdict": "Parked & archived at v0.8 (b831fb5/0edd535): SIM-k2 tied MoCHI-3S on CR9114, 8-cell parity dominance failed U-S34, eqFP trial2 nullified v0.7 hit (0/286), and lessons absorbed into 07_twinpeaks."
+    }
+  },
+  "remnants": {
+    "weft-hillclimb__02_weft_fiber": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "weft-hillclimb",
+      "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
+      "source_subpath": "workspaces/02_weft_fiber",
+      "kill_date": "2026-12-06",
+      "kill_category": "PARKED_SUBTRACK",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED UNTOUCHED (PRJNA1203351)",
+      "source_bytes": 1132182,
+      "tomb_bytes": 9309,
+      "tomb_files": [
+        "remnants/weft-hillclimb__02_weft_fiber/TOMB.md",
+        "remnants/weft-hillclimb__02_weft_fiber/STATUS.md"
+      ],
+      "one_line_verdict": "Parked on hold at v0.2: PCR DAF-seq dedup starved depth (N_uniq=242-1,388, only 1 3-way survivor NAPA p=7.34e-6) while proving u64 POPCNT (2.43 ms) & Sliding-Nucleosome Leakage Theorem."
+    },
+    "weft-hillclimb__07_weft_radon": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "runtime_dep_warning": "weft-repair/scripts/v03_exp_radon_apobec_hairpins.py",
+      "parent_repo": "weft-hillclimb",
+      "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
+      "source_subpath": "workspaces/07_weft_radon",
+      "kill_date": "2026-12-05",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED across all 4 pillars",
+      "source_bytes": 640102,
+      "tomb_bytes": 12291,
+      "tomb_files": [
+        "remnants/weft-hillclimb__07_weft_radon/TOMB.md",
+        "remnants/weft-hillclimb__07_weft_radon/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed post-AUDIT 1: no RNAfold-blind signal survived (cUUCGg saturated by regex/RNAfold, Mikl PRF 3/8, dnusA dR2=-0.0113), while surfacing T07-S1/S3 partial-alignment mixture mirage & T07-S6 normalizer offset."
+    },
+    "weft-hillclimb__09_weft_snapback": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "weft-hillclimb",
+      "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
+      "source_subpath": "workspaces/tier2_lab/09_weft_snapback",
+      "kill_date": "2026-12-05",
+      "kill_category": "PRE_EXEC_KILL",
+      "vault_status": "N/A (0 code run; eccdna_investigation & weft-phase untouched)",
+      "source_bytes": 1800,
+      "tomb_bytes": 5083,
+      "tomb_files": [
+        "remnants/weft-hillclimb__09_weft_snapback/TOMB.md",
+        "remnants/weft-hillclimb__09_weft_snapback/DROPPED.md"
+      ],
+      "one_line_verdict": "Pre-exec hard drop: markov_buf=3 blinds 2-6 bp Pol-theta stems (Z<=0.15) while DNAfold owns >=8 bp, and Pol-theta priming is 1D 3'-OH-anchored rather than 2D unanchored."
+    },
+    "weft-hillclimb__10_weft_dupguard": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "weft-hillclimb",
+      "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
+      "source_subpath": "workspaces/tier2_lab/10_weft_dupguard",
+      "kill_date": "2026-12-05",
+      "kill_category": "UTILITY_ONLY_DEFERRED",
+      "vault_status": "N/A (0 data touched)",
+      "source_bytes": 2139,
+      "tomb_bytes": 5446,
+      "tomb_files": [
+        "remnants/weft-hillclimb__10_weft_dupguard/TOMB.md",
+        "remnants/weft-hillclimb__10_weft_dupguard/UTILITY_ONLY.md"
+      ],
+      "one_line_verdict": "Reclassified UTILITY-ONLY: crowded 2024-2026 incumbents (DAF-seq UMI, DiMSum, Rosace), fiber KL/N chasm, and single-rep discrete clonal jackpot non-identifiability (PSERM Rep 1)."
+    },
+    "weft-hillclimb__triage_graveyard": {
+      "status": "ARCHIVE_ONLY_LEDGER",
+      "deletable": false,
+      "parent_repo": "weft-hillclimb",
+      "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
+      "source_subpath": "TRIAGE.md#3 + PRIORITY_QUEUE_2026-12-07.md#4",
+      "kill_date": "2026-12-07",
+      "kill_category": "TRIAGE_IDEATION_GRAVEYARD",
+      "vault_status": "N/A",
+      "source_bytes": 14894,
+      "tomb_bytes": 5594,
+      "tomb_files": [
+        "remnants/weft-hillclimb__triage_graveyard/TOMB.md"
+      ],
+      "one_line_verdict": "Ledger of 12 sequence-science triage kills (gnomAD short-read, SPRIGHT, binarized 20-AA, shallow Fiber-seq, etc.) and 32 cross-domain straight-up drops."
+    },
+    "Multicollis-maximalis__01_nhanes_extremal": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "6d5bca559a8bd2081b68b0e77f37ef8b610f5d50",
+      "source_subpath": "workspaces/01_nhanes_extremal",
+      "kill_date": "2026-12-06",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED UNTOUCHED (4/3/3 cycle split)",
+      "source_bytes": 451051,
+      "tomb_bytes": 11569,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md",
+        "remnants/Multicollis-maximalis__01_nhanes_extremal/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Clean v0.1 kill: ambulatory NHANES biomarkers are near-Gaussian in tails (nu=22.79, 0/298 strict pairs) and M_base saturates 5-yr mortality (C=0.8742, HR dC=-0.0001, LightGBM-Cox dC=-0.0056)."
+    },
+    "Multicollis-maximalis__07_twinpeaks": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "6d5bca559a8bd2081b68b0e77f37ef8b610f5d50",
+      "source_subpath": "workspaces/07_twinpeaks",
+      "kill_date": "2026-12-10",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "Pool B VAL_DEV & VAULT_FINAL = 100% SEALED UNTOUCHED",
+      "source_bytes": 3372065,
+      "tomb_bytes": 9938,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md",
+        "remnants/Multicollis-maximalis__07_twinpeaks/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Dropped post-AUDIT 1 + pure-Go dual probe (16.21m): Epistasis-dd triggered 51 BH FPs under 89% floor null & lost to S309/Linear2D; Jenga_AnisoGP swept 5/5 sparse N=500 (0.86-0.98)."
+    },
+    "Multicollis-maximalis__triage_graveyard": {
+      "status": "ARCHIVE_ONLY_LEDGER",
+      "deletable": false,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "6d5bca559a8bd2081b68b0e77f37ef8b610f5d50",
+      "source_subpath": "docs/triage/qec_to_genomics + TRIAGE.md#4",
+      "kill_date": "2026-12-11",
+      "kill_category": "TRIAGE_IDEATION_GRAVEYARD",
+      "vault_status": "N/A",
+      "source_bytes": 39839,
+      "tomb_bytes": 4252,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__triage_graveyard/TOMB.md"
+      ],
+      "one_line_verdict": "Ledger of QEC-07 (Hamming d=4), QEC-08 (odds-ratio/single-enhancer CRISPRi), 6 additional QEC-to-genomics Translate-Back rejections, and ~14 v2/v3 forensic kills."
+    }
+  },
+  "exclusions": {
+    "weft-phase": {
+      "category": "partial_kill",
+      "reason": "Top-level KILL_REPORT.md kills Claim B (S_cross) only; Claim A (WEFT-Phase-MC) passed AUDIT 3 (VAULT_FINAL ACCEPTED) with an active manuscript."
+    },
+    "Multicollis-maximalis": {
+      "category": "multi_workspace_active",
+      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 07_twinpeaks, triage_graveyard) harvested into remnants/ without flagging parent repo."
+    },
+    "weft-hillclimb": {
+      "category": "multi_workspace_active",
+      "reason": "Active multi-workspace repo; dead/parked sub-tracks (02_weft_fiber, 07_weft_radon, 09_weft_snapback, 10_weft_dupguard, triage_graveyard) harvested into remnants/ without flagging parent repo."
+    }
+  }
+}

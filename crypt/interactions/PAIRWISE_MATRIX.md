@@ -1,6 +1,6 @@
 # Pairwise Graveyard Interaction & Compatibility Matrix (`crypt/interactions/PAIRWISE_MATRIX.md`)
 
-> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`22`** corpses (`12` tombs + `10` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
+> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`26`** corpses (`12` tombs + `14` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
 
 ---
 
@@ -29,7 +29,11 @@
 | **[`07_twinpeaks`](Multicollis-maximalis__07_twinpeaks.md)** | `L01`, `L04`, `L06` | `PRIM-12` (`go1.24` `8.5–16.3×`), `PRIM-13` (`89%`-floor null), `P-01` capacity bound | `× MonoPep` + `weft-audit` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)); `× 01_nhanes_extremal` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
 | **[`09_scalefree_me`](Multicollis-maximalis__09_scalefree_me.md)** | `L01`, `L02`, `L04`, `L07` | `Null_FwdLink` dichotomy proof, `colNorms` spline fix, tetrad-clustered Wald | `× 10_scalefree_sga` (`Part A` → `PRIM-17`); `× MonoPep` + `07_twinpeaks` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)); `× weft-epidemiology` (`FAME` blocking) |
 | **[`10_scalefree_sga`](Multicollis-maximalis__10_scalefree_sga.md)** | `L01`, `L04`, `L07` | `PRIM-17` (`P-02` `WLS-ForwardSIM + E_SN`, `2.45× ARE`, `6/6` nulls calibrated) | `× 09_scalefree_me`; `× 07_twinpeaks` + `MonoPep` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)); `× weft-scalefree` |
-| **[`Multicollis triage`](Multicollis-maximalis__triage_graveyard.md)** | `L02`, `L06` | `Translate-Back Shared-Ancestor Test` (`QEC-07/08` + `v2`/`v3` forensic ledger) | `× weft-qec` (`H_8` classical parity twin); `× 07_weft_radon` (`QEC-08` bulk cell-state heterogeneity = `T07-S1/S3`) |
+| **[`Multicollis triage`](Multicollis-maximalis__triage_graveyard.md)** | `L02`, `L06`, `L07` | `Translate-Back Shared-Ancestor Test` (`QEC-07/08` + `v2`/`v3` forensic + `v1`/`v3` Card-Polish Illusion) | `× weft-qec` (`H_8` classical parity twin); `× 07_weft_radon` (`QEC-08` bulk cell-state heterogeneity = `T07-S1/S3`) |
+| **[`cld108_dms_floor_epistasis`](Multicollis-maximalis__cld108_dms_floor_epistasis.md)** | `L01`, `L04`, `L07` | `5`-field MaveDB union clustering, `output_count == 0 -> NA` check, Go `WLS`/`Tobit` DMS suite | `× 09_scalefree_me` & `10_scalefree_sga` (`P-02` `0/3` trilogy); `× MonoPep` + `07_twinpeaks` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)) |
+| **[`cld17_splicedrug_ortho_demix`](Multicollis-maximalis__cld17_splicedrug_ortho_demix.md)** | `L01`, `L05` | Pure-Go `P-01` `MonoRank2-HardOrtho` + `[0,1]` Tobit + `DemixExtremeRays` kernel | `× 07_twinpeaks` (`P-01` extreme-floor `97.7%` support test); `× 10_weft_dupguard` + `weft-audit` (`L03`/`L05` minigene trap) |
+| **[`cld319_bridge_rna_epistasis`](Multicollis-maximalis__cld319_bridge_rna_epistasis.md)** | `L01`, `L04`, `L06` | `barcode.go` R2 flank matcher (`r=0.97744`), `P-04` Woodbury CR3 Go kernel (`p04_sim.go`) | `× MonoPep` & `07_twinpeaks` (`36/36 → 0/36` `lod_floor` mirage); `× 07_weft_radon` + `weft-rna` (spinoff `11_bridge_rna_biophysics`) |
+| **[`cld66_scp_mnar_factors`](Multicollis-maximalis__cld66_scp_mnar_factors.md)** | `L04`, `L05`, `L06` | `PRIM-18` (`P-65` pure-Go `xiong_pelger.go` + CSR-WALS `omicsGMF`, `vol_norm` check) | `× weft-scalefree` (`U-S33` `>65%` dropout wall); `× chromatin-repair` (`N_eff`); `× 01_nhanes_extremal` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
 
 ---
 

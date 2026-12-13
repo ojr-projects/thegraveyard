@@ -13,22 +13,22 @@ weft-qec | 75.10 MB | /home/oliver/code/weft-qec | git@github.com:ojr-projects/w
 
 ---
 
-## 2. Flagged Tracks for Deletion (`8` Tracks | `5.99 MB` Reclaimable)
+## 2. Flagged Tracks for Deletion (`8` Tracks | `7.68 MB` Reclaimable)
 
 ```text
-Multicollis-maximalis__07_twinpeaks       |   3.22 MB | /home/oliver/code/Multicollis-maximalis/workspaces/07_twinpeaks       | remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md
-weft-hillclimb__02_weft_fiber             |   1.08 MB | /home/oliver/code/weft-hillclimb/workspaces/02_weft_fiber             | remnants/weft-hillclimb__02_weft_fiber/TOMB.md
-weft-hillclimb__07_weft_radon             | 625 KB    | /home/oliver/code/weft-hillclimb/workspaces/07_weft_radon             | remnants/weft-hillclimb__07_weft_radon/TOMB.md [DEP: weft-repair/scripts/v03_exp_radon_apobec_hairpins.py]
-Multicollis-maximalis__01_nhanes_extremal | 440 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/01_nhanes_extremal | remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md
-Multicollis-maximalis__09_scalefree_me    | 356 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/09_scalefree_me    | remnants/Multicollis-maximalis__09_scalefree_me/TOMB.md
-Multicollis-maximalis__10_scalefree_sga   | 308 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/10_scalefree_sga   | remnants/Multicollis-maximalis__10_scalefree_sga/TOMB.md
-weft-hillclimb__10_weft_dupguard          |   2 KB    | /home/oliver/code/weft-hillclimb/workspaces/tier2_lab/10_weft_dupguard | remnants/weft-hillclimb__10_weft_dupguard/TOMB.md
-weft-hillclimb__09_weft_snapback          |   2 KB    | /home/oliver/code/weft-hillclimb/workspaces/tier2_lab/09_weft_snapback | remnants/weft-hillclimb__09_weft_snapback/TOMB.md
+Multicollis-maximalis__07_twinpeaks               |   3.22 MB | /home/oliver/code/Multicollis-maximalis/workspaces/07_twinpeaks               | remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md
+Multicollis-maximalis__cld319_bridge_rna_epistasis |   1.89 MB | /home/oliver/code/Multicollis-maximalis/workspaces/cld319_bridge_rna_epistasis | remnants/Multicollis-maximalis__cld319_bridge_rna_epistasis/TOMB.md
+Multicollis-maximalis__cld108_dms_floor_epistasis | 813 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld108_dms_floor_epistasis | remnants/Multicollis-maximalis__cld108_dms_floor_epistasis/TOMB.md
+Multicollis-maximalis__cld17_splicedrug_ortho_demix | 463 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld17_splicedrug_ortho_demix | remnants/Multicollis-maximalis__cld17_splicedrug_ortho_demix/TOMB.md
+Multicollis-maximalis__01_nhanes_extremal         | 443 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/01_nhanes_extremal         | remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md
+Multicollis-maximalis__09_scalefree_me            | 359 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/09_scalefree_me            | remnants/Multicollis-maximalis__09_scalefree_me/TOMB.md
+Multicollis-maximalis__10_scalefree_sga           | 311 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/10_scalefree_sga           | remnants/Multicollis-maximalis__10_scalefree_sga/TOMB.md
+Multicollis-maximalis__cld66_scp_mnar_factors     | 244 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld66_scp_mnar_factors     | remnants/Multicollis-maximalis__cld66_scp_mnar_factors/TOMB.md [DEP: docs/triage/PRIMITIVES_REGISTRY.md (P-65 code_ref)]
 ```
 
 ---
 
-## 3. Already Deleted Locally (`DELETED_LOCAL` — Tombs Preserved: `11` Repos / `2.31 GB` Reclaimed)
+## 3. Already Deleted Locally (`DELETED_LOCAL` — `11` Repos / `2.31 GB` + `4` Tracks / `1.69 MB` Reclaimed)
 
 ```text
 weft-audit           |   1.77 GB reclaimed | git@github.com:ojr-projects/weft-audit.git           | tombs/weft-audit/TOMB.md
@@ -44,12 +44,19 @@ weft-forensics       | 244 KB reclaimed    | git@github.com:ojr-projects/weft-fo
 weft-rna             | 244 KB reclaimed    | git@github.com:ojr-projects/weft-rna.git             | tombs/weft-rna/TOMB.md
 ```
 
+```text
+weft-hillclimb__02_weft_fiber    |   1.08 MB reclaimed | remnants/weft-hillclimb__02_weft_fiber/TOMB.md
+weft-hillclimb__07_weft_radon    | 625 KB reclaimed    | remnants/weft-hillclimb__07_weft_radon/TOMB.md
+weft-hillclimb__09_weft_snapback |   2 KB reclaimed    | remnants/weft-hillclimb__09_weft_snapback/TOMB.md
+weft-hillclimb__10_weft_dupguard |   2 KB reclaimed    | remnants/weft-hillclimb__10_weft_dupguard/TOMB.md
+```
+
 ---
 
 ## 4. Archive-Only Triage Ledgers (Non-Directory Remnants)
 
 ```text
-Multicollis-maximalis__triage_graveyard | 39 KB -> 4 KB | remnants/Multicollis-maximalis__triage_graveyard/TOMB.md
+Multicollis-maximalis__triage_graveyard | 39 KB -> 8 KB | remnants/Multicollis-maximalis__triage_graveyard/TOMB.md
 weft-hillclimb__triage_graveyard        | 15 KB -> 5 KB | remnants/weft-hillclimb__triage_graveyard/TOMB.md
 ```
 
@@ -60,4 +67,4 @@ weft-hillclimb__triage_graveyard        | 15 KB -> 5 KB | remnants/weft-hillclim
 - **Pending Compaction:** `0` uncompacted whole-repo targets and `0` unharvested sub-workspace kill/parked tracks.
 - **Excluded / Active Parents (NOT Flagged for Whole-Repo Deletion):**
   - `weft-phase` (`1.44 GB`, `partial_kill`): Claim B (`S_cross`) killed; Claim A (`WEFT-Phase-MC`) passed `AUDIT 3` with an active manuscript.
-  - `Multicollis-maximalis` & `weft-hillclimb` (`multi_workspace_active`): Active multi-workspace repos whose dead/parked tracks live in §2 & §4 above.
+  - `Multicollis-maximalis` & `weft-hillclimb` (`multi_workspace_active`): Active multi-workspace repos whose dead/parked tracks live in §2–§4 above.

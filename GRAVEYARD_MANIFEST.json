@@ -246,7 +246,7 @@
   },
   "remnants": {
     "weft-hillclimb__02_weft_fiber": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "weft-hillclimb",
       "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
@@ -263,7 +263,7 @@
       "one_line_verdict": "Parked on hold at v0.2: PCR DAF-seq dedup starved depth (N_uniq=242-1,388, only 1 3-way survivor NAPA p=7.34e-6) while proving u64 POPCNT (2.43 ms) & Sliding-Nucleosome Leakage Theorem."
     },
     "weft-hillclimb__07_weft_radon": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "runtime_dep_warning": "weft-repair/scripts/v03_exp_radon_apobec_hairpins.py",
       "parent_repo": "weft-hillclimb",
@@ -281,7 +281,7 @@
       "one_line_verdict": "Killed post-AUDIT 1: no RNAfold-blind signal survived (cUUCGg saturated by regex/RNAfold, Mikl PRF 3/8, dnusA dR2=-0.0113), while surfacing T07-S1/S3 partial-alignment mixture mirage & T07-S6 normalizer offset."
     },
     "weft-hillclimb__09_weft_snapback": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "weft-hillclimb",
       "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
@@ -298,7 +298,7 @@
       "one_line_verdict": "Pre-exec hard drop: markov_buf=3 blinds 2-6 bp Pol-theta stems (Z<=0.15) while DNAfold owns >=8 bp, and Pol-theta priming is 1D 3'-OH-anchored rather than 2D unanchored."
     },
     "weft-hillclimb__10_weft_dupguard": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "weft-hillclimb",
       "parent_head_sha": "a886e646ad5eb59778b1853a74384a9b490afa80",
@@ -413,6 +413,75 @@
         "remnants/Multicollis-maximalis__triage_graveyard/TOMB.md"
       ],
       "one_line_verdict": "Ledger of QEC-07 (Hamming d=4), QEC-08 (odds-ratio/single-enhancer CRISPRi), 6 QEC-to-genomics Translate-Back rejections, W1-C2C-04 supersession, ~14 v2/v3 forensic kills, and v1/v3 Card-Polish Illusion protocol discards."
+    },
+    "Multicollis-maximalis__cld108_dms_floor_epistasis": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "870ccd03501b09daeff2ec540244eb11d29b8368",
+      "source_subpath": "workspaces/cld108_dms_floor_epistasis",
+      "kill_date": "2026-12-13",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (90 clusters / 285 sets) & VAULT_FINAL (80 / 727) = 100% SEALED UNTOUCHED",
+      "source_bytes": 832193,
+      "tomb_bytes": 21593,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld108_dms_floor_epistasis/TOMB.md",
+        "remnants/Multicollis-maximalis__cld108_dms_floor_epistasis/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed at v0.1 on MaveDB: 2018 Unwt-ForwardSIM already calibrates Task A nulls (FWER<=0.025) & captures 97.7-99.99% RMSE gain, while Box-Cox/Raw beat all P-02 models on ClinVar; P-02 now 0/3."
+    },
+    "Multicollis-maximalis__cld17_splicedrug_ortho_demix": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "870ccd03501b09daeff2ec540244eb11d29b8368",
+      "source_subpath": "workspaces/cld17_splicedrug_ortho_demix",
+      "kill_date": "2026-12-12",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (63 clusters / 7,970 vars) & VAULT_FINAL (65 / 8,141) = 100% SEALED UNTOUCHED",
+      "source_bytes": 474371,
+      "tomb_bytes": 21827,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld17_splicedrug_ortho_demix/TOMB.md",
+        "remnants/Multicollis-maximalis__cld17_splicedrug_ortho_demix/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed at v0.1 on ELP1 MPSA: 97.7% sat at <=1% PSI floor leaving N=138 common interior and R2_rep(rg-nvs)=0.0062, MonoRank2 tied 1D SIM (5/6), and 0 dd hits; endogenous GSE221868 RNA-seq untouched."
+    },
+    "Multicollis-maximalis__cld319_bridge_rna_epistasis": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "870ccd03501b09daeff2ec540244eb11d29b8368",
+      "source_subpath": "workspaces/cld319_bridge_rna_epistasis",
+      "kill_date": "2026-12-13",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (4,190 Target / 4,117 Donor) & VAULT_FINAL (4,194 / 6,217) = 100% SEALED UNTOUCHED",
+      "source_bytes": 1982245,
+      "tomb_bytes": 18326,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld319_bridge_rna_epistasis/TOMB.md",
+        "remnants/Multicollis-maximalis__cld319_bridge_rna_epistasis/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed at v0.1 on IS621 MOESM3: B3_AdditiveSIM + Woodbury CR3 collapsed 36/36 Bonferroni pairs & 94.0% Donor quartets to 0/36 BH (p_cr3=0.9849/0.8609, CV dR2=+0.0002), spawning 11_bridge_rna_biophysics."
+    },
+    "Multicollis-maximalis__cld66_scp_mnar_factors": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "runtime_dep_warning": "docs/triage/PRIMITIVES_REGISTRY.md (P-65 code_ref)",
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "870ccd03501b09daeff2ec540244eb11d29b8368",
+      "source_subpath": "workspaces/cld66_scp_mnar_factors",
+      "kill_date": "2026-12-12",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (37 pSCoPE / 16 plexDIA runs) & VAULT_FINAL (35 / 10) = 100% SEALED UNTOUCHED",
+      "source_bytes": 249895,
+      "tomb_bytes": 17695,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld66_scp_mnar_factors/TOMB.md",
+        "remnants/Multicollis-maximalis__cld66_scp_mnar_factors/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Killed at v0.1.2 on nPOP SCP: 66% missingness shrunk Hajek N_eff to 16.7-44.4 so IPW variance lost to Mean-SVD/SoftImpute/CC-PCA/HKNN while C2_AUC=1.000 saturated; P-65 Go kernel salvaged REUSABLE_KERNEL."
     }
   },
   "exclusions": {
@@ -422,7 +491,7 @@
     },
     "Multicollis-maximalis": {
       "category": "multi_workspace_active",
-      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, triage_graveyard) harvested into remnants/ without flagging parent repo."
+      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, cld108_dms_floor_epistasis, cld17_splicedrug_ortho_demix, cld319_bridge_rna_epistasis, cld66_scp_mnar_factors, triage_graveyard) harvested into remnants/ without flagging parent repo."
     },
     "weft-hillclimb": {
       "category": "multi_workspace_active",

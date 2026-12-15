@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T10:20:00Z",
+  "updated_at": "2026-12-15T11:44:44Z",
   "tombs": {
     "MonoPep": {
       "status": "DELETED_LOCAL",
@@ -624,6 +624,57 @@
         "remnants/Multicollis-maximalis__syn118_psi_knockrbp_apa/KILL_REPORT.md"
       ],
       "one_line_verdict": "Phase-0 fast-kill on Psi x KnockRBP APA/AS: Martinez 2022/Rodell 2026 scoop + PUS-KD/BIDSEQ_QUANT cell-line disjointness (0 K562/HepG2 sites) + DRS_DIRECTRMDB 0.5%/6.6% POISONED_TRAP + Arabidopsis GSE201841 mismatch."
+    },
+    "Multicollis-maximalis__idv2_01_hdx_ex2": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "33b29a61706951b02c67c6650217daac96bfc684",
+      "source_subpath": "workspaces/idv2_01_hdx_ex2",
+      "kill_date": "2026-12-15",
+      "kill_category": "PRE_EXEC_KILL",
+      "vault_status": "100% VIRGIN / 0 outcomes touched / 0 vault splits created",
+      "source_bytes": 33145,
+      "tomb_bytes": 15559,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__idv2_01_hdx_ex2/TOMB.md",
+        "remnants/Multicollis-maximalis__idv2_01_hdx_ex2/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Phase-0 fast-kill on EX2 HDX-MS: Kan Dec 2026 Merck GNN / HXEnsemble / PFNet / LMEFold (0.831) scoop crowding + Zenodo 15426072 F=0.7 back-exchange & pH 6-8 traps + 16 NMR / 25 complex ceiling (NO_VIABLE_SPINOFF)."
+    },
+    "Multicollis-maximalis__syn115_119_psi_recoding_adar": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "33b29a61706951b02c67c6650217daac96bfc684",
+      "source_subpath": "workspaces/syn115_119_psi_recoding_adar",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (1,433 clusters / 15,750 genes) & VAULT_FINAL (1,469 / 15,314) = 100% SEALED UNTOUCHED",
+      "source_bytes": 1978518,
+      "tomb_bytes": 22733,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__syn115_119_psi_recoding_adar/TOMB.md",
+        "remnants/Multicollis-maximalis__syn115_119_psi_recoding_adar/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Clean two-arm v0.05 kill (BIDSEQ+PRAISE+BACS; DRS_DIRECTRMDB 4.85-9.75% POISONED_TRAP): Arm A 0/30 MH hits (1-4 DEV stop Psi; uORF fails 5UTR/CDS); Arm B A:Psi null & BACS B2_pm15 FWER=0.021 exposed as short-read Alu-edge artifact."
+    },
+    "Multicollis-maximalis__syn120_mirna_chromatin_processing": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "33b29a61706951b02c67c6650217daac96bfc684",
+      "source_subpath": "workspaces/syn120_mirna_chromatin_processing",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (483 locus / 642 study) & VAULT_FINAL (505 / 586) = 100% SEALED UNTOUCHED",
+      "source_bytes": 6461493,
+      "tomb_bytes": 19761,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__syn120_mirna_chromatin_processing/TOMB.md",
+        "remnants/Multicollis-maximalis__syn120_mirna_chromatin_processing/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Fast-kill at v0.05 on miRNATissueAtlas 2027 x ChIP-Atlas BED05: HostTSS R2=0.0763 leaves ~92% residual noise, tRF fails perm (p=0.3936, 94.9% zeros), organoid dY_chrom<=0%; Test 2 proves 5p/3p cancels chromatin (0.0%, M. mulatta spinoff)."
     }
   },
   "exclusions": {
@@ -633,7 +684,7 @@
     },
     "Multicollis-maximalis": {
       "category": "multi_workspace_active",
-      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 06_msms_phys, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, 12_ecdna_coset, cld108_dms_floor_epistasis, cld17_splicedrug_ortho_demix, cld319_bridge_rna_epistasis, cld377_hiphop_moa_sim, cld571_crossnobis_gi, cld66_scp_mnar_factors, cld670_yeast_complex_strain, cld721_p79_metabolome_geom, syn118_psi_knockrbp_apa, triage_graveyard) harvested into remnants/ without flagging parent repo."
+      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 06_msms_phys, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, 12_ecdna_coset, cld108_dms_floor_epistasis, cld17_splicedrug_ortho_demix, cld319_bridge_rna_epistasis, cld377_hiphop_moa_sim, cld571_crossnobis_gi, cld66_scp_mnar_factors, cld670_yeast_complex_strain, cld721_p79_metabolome_geom, idv2_01_hdx_ex2, syn115_119_psi_recoding_adar, syn118_psi_knockrbp_apa, syn120_mirna_chromatin_processing, triage_graveyard) harvested into remnants/ without flagging parent repo."
     },
     "weft-hillclimb": {
       "category": "multi_workspace_active",

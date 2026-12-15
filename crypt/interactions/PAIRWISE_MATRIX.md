@@ -1,6 +1,6 @@
 # Pairwise Graveyard Interaction & Compatibility Matrix (`crypt/interactions/PAIRWISE_MATRIX.md`)
 
-> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`34`** corpses (`13` tombs + `21` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
+> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`37`** corpses (`13` tombs + `24` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
 
 ---
 
@@ -42,6 +42,9 @@
 | **[`cld721_p79_metabolome_geom`](Multicollis-maximalis__cld721_p79_metabolome_geom.md)** | `L02`, `L04`, `L06` | `PRIM-19` (`Crossnobis` + `Procrustes–Bures` Go kernel), `Ref-Crossnobis` (`Fixed_Ctrl_Prec`) | `× cld571_crossnobis_gi` (`E-distance` superiority); `× 01_nhanes_extremal` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
 | **[`06_msms_phys`](Multicollis-maximalis__06_msms_phys.md)** | `L04`, `L06`, `L08` | `CLR` closure removal, `> 0.35 * prec_mz` ITMS filter, Go `ProteomeTools` reader | `× weft-hillclimb triage` (`20`-AA trap `L06`); `× cld17` + `07_twinpeaks` (`64.2% vs 35.3%` zero-floor) |
 | **[`syn118_psi_knockrbp_apa`](Multicollis-maximalis__syn118_psi_knockrbp_apa.md)** | `L03`, `L05` | Non-outcome Phase-0 concordance audit (`DRS_DIRECTRMDB 0.5–6.6%` `POISONED_TRAP`, `KnockRBP` `709` `K562/HepG2`) | `× Multicollis triage` (Exact-Dataset Gate); `× eccdna_investigation` + `weft-chimera` (`L03` trap; `syn115_119` heads-up) |
+| **[`idv2_01_hdx_ex2`](Multicollis-maximalis__idv2_01_hdx_ex2.md)** | `L03`, `L04`, `L05`, `L08` | Phase-0 HDX-MS harvest (`18` 2006–2026 sources, `F=0.7` / `pH 6–8` traps, `Kan`/`HXEnsemble` floors) | `× cld377` + `cld571` (`L03`/`L04` Phase-0 scoop veto); `× cld670` + `syn118` (`L05` `N=16/25` ceiling); `× Multicollis triage` (`v2` Card-Polish Illusion) |
+| **[`syn115_119_psi_recoding_adar`](Multicollis-maximalis__syn115_119_psi_recoding_adar.md)** | `L03`, `L04`, `L05` | Pure-Go MH + `RNAfold 501-nt` triplet `(5', A, 3')` extractor, `Alu vs NON_ALU` spatial gradient audit | `× syn118_psi_knockrbp_apa` (shared `DRS_DIRECTRMDB` trap + `GSE201841` fix); `× eccdna_investigation` (`L03` unique-kmer boundary trap); `× RiboTriad` (`CDS Ψ`) |
+| **[`syn120_mirna_chromatin_processing`](Multicollis-maximalis__syn120_mirna_chromatin_processing.md)** | `L02`, `L05`, `L08` | Pure-Go `CLR` Ridge + `LeftCensoredAFT`, `2`-axis locus/study vault, `5p/3p` algebraic cancellation proof | `× MonoPep` (`7.6%` weak-nuisance residualization leakage); `× cld66` (`P-190 CAFT` zero-inflation); `× RiboTriad`/`06_msms_phys` (`5p/3p` internal denominator) |
 
 ---
 

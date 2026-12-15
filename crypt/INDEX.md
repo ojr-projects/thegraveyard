@@ -13,7 +13,7 @@
 
 ## 1. Fresh-Dead Interaction Queue (Priority 1)
 
-Every entry in `GRAVEYARD_MANIFEST.json` (`13` whole-repo tombs + `21` harvested track remnants = `34` corpses) must have a verified interaction page in [`crypt/interactions/`](interactions/PAIRWISE_MATRIX.md). Newly compacted tombs (`fresh_dead`) are audited first against all existing corpses.
+Every entry in `GRAVEYARD_MANIFEST.json` (`13` whole-repo tombs + `24` harvested track remnants = `37` corpses) must have a verified interaction page in [`crypt/interactions/`](interactions/PAIRWISE_MATRIX.md). Newly compacted tombs (`fresh_dead`) are audited first against all existing corpses.
 
 ### Whole-Repo Tombs (`tombs/`)
 1. **[`MonoPep`](interactions/MonoPep.md)** — Protein DMS/proteomics monotonicity, `Theorem G7b` residualization mirage & `R&R` sparsity (**`DELETED_LOCAL`**, `73.84 MB` reclaimed)
@@ -52,6 +52,9 @@ Every entry in `GRAVEYARD_MANIFEST.json` (`13` whole-repo tombs + `21` harvested
 32. **[`Multicollis-maximalis__cld721_p79_metabolome_geom`](interactions/Multicollis-maximalis__cld721_p79_metabolome_geom.md)** — `rCCA` beats `Procrustes–Bures` `7/7` LOCO, `E-distance` resists uneven-$N$ where pooled `Crossnobis` inflates `3.5×` (`FRANZOSA`), `CAMP ↔ CCLE` MS batch clash (**`DELETED_LOCAL`**, `1.04 MB` reclaimed)
 33. **[`Multicollis-maximalis__06_msms_phys`](interactions/Multicollis-maximalis__06_msms_phys.md)** — `ProteomeTools` HCD/CID (`3.14M` `DEV` spectra): smooth `d=5` bilinear lost `2.3×–6.3×` to sparse `20×20`, `HCD vs CID` `97.3%` 1D/local, `Prosit` saturation (`FLAGGED_FOR_DELETION`)
 34. **[`Multicollis-maximalis__syn118_psi_knockrbp_apa`](interactions/Multicollis-maximalis__syn118_psi_knockrbp_apa.md)** — Phase-0 kill (`Ψ` × `KnockRBP`): `BIDSEQ_QUANT` vs `PUS`-KD cell-line disjointness (`0` `K562/HepG2`) & `DRS_DIRECTRMDB` `0.5%`/`6.6%` `POISONED_TRAP` (`FLAGGED_FOR_DELETION`)
+35. **[`Multicollis-maximalis__idv2_01_hdx_ex2`](interactions/Multicollis-maximalis__idv2_01_hdx_ex2.md)** — Phase-0 HDX-MS kill: `Kan Dec 2026` / `HXEnsemble` / `LMEFold 0.831` crowding, `Zenodo 15426072` `F=0.7` & `pH 6–8` traps, `16` NMR / `25` complex ceiling (`FLAGGED_FOR_DELETION`)
+36. **[`Multicollis-maximalis__syn115_119_psi_recoding_adar`](interactions/Multicollis-maximalis__syn115_119_psi_recoding_adar.md)** — `TransCODE`/`REDIportal v3` × `Ψ` `v0.05` kill: `1–4` stop `Ψ` (`0/30` MH hits), `DRS_DIRECTRMDB 4.85–9.75%`, short-read Alu-edge artifact (`FLAGGED_FOR_DELETION`)
+37. **[`Multicollis-maximalis__syn120_mirna_chromatin_processing`](interactions/Multicollis-maximalis__syn120_mirna_chromatin_processing.md)** — `miRNATissueAtlas 2027` × `ChIP-Atlas` `v0.05` kill: `7.6%` `R²` residual ceiling, `tRF` `p=0.39`, organoids `<= 0%`; `5p/3p` cancels chromatin (`0.0%`, `M. mulatta` spinoff) (`FLAGGED_FOR_DELETION`)
 
 ---
 

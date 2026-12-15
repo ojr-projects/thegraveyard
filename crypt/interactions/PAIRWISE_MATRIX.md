@@ -1,6 +1,6 @@
 # Pairwise Graveyard Interaction & Compatibility Matrix (`crypt/interactions/PAIRWISE_MATRIX.md`)
 
-> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`32`** corpses (`13` tombs + `19` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
+> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`34`** corpses (`13` tombs + `21` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
 
 ---
 
@@ -40,6 +40,8 @@
 | **[`cld571_crossnobis_gi`](Multicollis-maximalis__cld571_crossnobis_gi.md)** | `L04`, `L06` | Perturb-seq null-vs-null inversion proof, Zenodo `13350497` inventory | `× cld721_p79_metabolome_geom` (`P-79` twin kill); `× Multicollis triage` (`Q=I` domain fit) |
 | **[`cld670_yeast_complex_strain`](Multicollis-maximalis__cld670_yeast_complex_strain.md)** | `L04`, `L05` | `$n_k=1$` `UT-IGSP` veto, live `77.7%` trans-hotspot pQTL plurality check | `× weft-epidemiology` & `chromatin-repair` (hotspot LD `L05`); `× cld66` (`<4%` vs `66%` NA bounds) |
 | **[`cld721_p79_metabolome_geom`](Multicollis-maximalis__cld721_p79_metabolome_geom.md)** | `L02`, `L04`, `L06` | `PRIM-19` (`Crossnobis` + `Procrustes–Bures` Go kernel), `Ref-Crossnobis` (`Fixed_Ctrl_Prec`) | `× cld571_crossnobis_gi` (`E-distance` superiority); `× 01_nhanes_extremal` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
+| **[`06_msms_phys`](Multicollis-maximalis__06_msms_phys.md)** | `L04`, `L06`, `L08` | `CLR` closure removal, `> 0.35 * prec_mz` ITMS filter, Go `ProteomeTools` reader | `× weft-hillclimb triage` (`20`-AA trap `L06`); `× cld17` + `07_twinpeaks` (`64.2% vs 35.3%` zero-floor) |
+| **[`syn118_psi_knockrbp_apa`](Multicollis-maximalis__syn118_psi_knockrbp_apa.md)** | `L03`, `L05` | Non-outcome Phase-0 concordance audit (`DRS_DIRECTRMDB 0.5–6.6%` `POISONED_TRAP`, `KnockRBP` `709` `K562/HepG2`) | `× Multicollis triage` (Exact-Dataset Gate); `× eccdna_investigation` + `weft-chimera` (`L03` trap; `syn115_119` heads-up) |
 
 ---
 

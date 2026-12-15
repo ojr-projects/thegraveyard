@@ -38,6 +38,7 @@ Large/clean stems        (>= 7–8 bp)       ──▶ Already owned by RNAfold 
 | **[`12_ecdna_coset`](../interactions/Multicollis-maximalis__12_ecdna_coset.md)** | `AmpliconRepository` FISH (`N=59`/`41`) & `CoRAL` (`N=60`/`115`) | `AC 2.0.1` native `signed cc_margin` (`0.0618 / 0.0467`) & `median_feature_CN` (`0.8056`) beat `Coset gap` (`0.1299 / 0.0959`) once `1.0` constant-confidence bug was fixed. | `[CONFIRMED]` |
 | **[`cld721_p79_metabolome_geom`](../interactions/Multicollis-maximalis__cld721_p79_metabolome_geom.md)** | `muller2022` `7` LOCO studies, `CAMP`, & `CCLE` | Ridge `rCCA` beat `Procrustes–Bures` **`7/7` LOCO** (`ΔFOSCTTM = +0.0532 [+0.0389, +0.0666]`), and `scPerturb E-distance` matched null debiasing while resisting `3.5×` uneven-$N$ drift. | `[CONFIRMED]` |
 | **[`cld571_crossnobis_gi`](../interactions/Multicollis-maximalis__cld571_crossnobis_gi.md)** | Replogle `RPE1` / `K562` & `Norman 2019` | `OCCAM` (Nov 2026) showed simple `PCA+TVN` (`44.67%`) already sits within **`~1.5` points** of 90M-param deep baselines (`46.15%`), alongside `EFAAR` & `scPerturb`. | `[CONFIRMED]` |
+| **[`06_msms_phys`](../interactions/Multicollis-maximalis__06_msms_phys.md)** | `ProteomeTools` HCD/CID (`3.14M` `DEV` spectra) | `Prosit 2020` (`SA ~ 0.90–0.92`) & `FastSpel` (2025) saturate canonical MS/MS intensity (`Tier2d` `0.584–0.631`); paired `HCD vs CID` (`> 0.35 m/z`) is **`97.3%` (`0.491 / 0.505`)** 1D/local (`Distal 20x20` `+0.00969`). | `[CONFIRMED]` |
 
 ---
 

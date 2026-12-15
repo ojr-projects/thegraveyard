@@ -5,41 +5,31 @@
 
 ---
 
-## 1. Flagged Repos for Deletion (`2` Repos | `1.51 GB` Reclaimable)
+## 1. Flagged Repos for Deletion (`0` Repos | `0 B` Reclaimable)
 
 ```text
-RiboTriad |   1.44 GB | /home/oliver/code/RiboTriad | git@github.com:ojr-projects/RiboTriad.git | tombs/RiboTriad/TOMB.md
-weft-qec  |  75.10 MB | /home/oliver/code/weft-qec  | git@github.com:ojr-projects/weft-qec.git  | tombs/weft-qec/TOMB.md
+(none)
 ```
 
 ---
 
-## 2. Flagged Tracks for Deletion (`13` Tracks | `11.16 MB` Reclaimable)
+## 2. Flagged Tracks for Deletion (`2` Tracks | `2.83 MB` Reclaimable)
 
 ```text
-Multicollis-maximalis__07_twinpeaks               |   3.22 MB | /home/oliver/code/Multicollis-maximalis/workspaces/07_twinpeaks               | remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md
-Multicollis-maximalis__12_ecdna_coset             |   2.38 MB | /home/oliver/code/Multicollis-maximalis/workspaces/12_ecdna_coset             | remnants/Multicollis-maximalis__12_ecdna_coset/TOMB.md
-Multicollis-maximalis__cld319_bridge_rna_epistasis |   1.89 MB | /home/oliver/code/Multicollis-maximalis/workspaces/cld319_bridge_rna_epistasis | remnants/Multicollis-maximalis__cld319_bridge_rna_epistasis/TOMB.md
-Multicollis-maximalis__cld721_p79_metabolome_geom |   1.04 MB | /home/oliver/code/Multicollis-maximalis/workspaces/cld721_p79_metabolome_geom | remnants/Multicollis-maximalis__cld721_p79_metabolome_geom/TOMB.md
-Multicollis-maximalis__cld108_dms_floor_epistasis | 813 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld108_dms_floor_epistasis | remnants/Multicollis-maximalis__cld108_dms_floor_epistasis/TOMB.md
-Multicollis-maximalis__cld17_splicedrug_ortho_demix | 463 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld17_splicedrug_ortho_demix | remnants/Multicollis-maximalis__cld17_splicedrug_ortho_demix/TOMB.md
-Multicollis-maximalis__01_nhanes_extremal         | 443 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/01_nhanes_extremal         | remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md
-Multicollis-maximalis__09_scalefree_me            | 359 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/09_scalefree_me            | remnants/Multicollis-maximalis__09_scalefree_me/TOMB.md
-Multicollis-maximalis__10_scalefree_sga           | 311 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/10_scalefree_sga           | remnants/Multicollis-maximalis__10_scalefree_sga/TOMB.md
-Multicollis-maximalis__cld66_scp_mnar_factors     | 244 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld66_scp_mnar_factors     | remnants/Multicollis-maximalis__cld66_scp_mnar_factors/TOMB.md [DEP: docs/triage/PRIMITIVES_REGISTRY.md (P-65 code_ref)]
-Multicollis-maximalis__cld670_yeast_complex_strain |  27 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld670_yeast_complex_strain | remnants/Multicollis-maximalis__cld670_yeast_complex_strain/TOMB.md
-Multicollis-maximalis__cld571_crossnobis_gi       |  17 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld571_crossnobis_gi       | remnants/Multicollis-maximalis__cld571_crossnobis_gi/TOMB.md
-Multicollis-maximalis__cld377_hiphop_moa_sim      |  16 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld377_hiphop_moa_sim      | remnants/Multicollis-maximalis__cld377_hiphop_moa_sim/TOMB.md
+Multicollis-maximalis__06_msms_phys            | 2.81 MB | /home/oliver/code/Multicollis-maximalis/workspaces/06_msms_phys            | remnants/Multicollis-maximalis__06_msms_phys/TOMB.md
+Multicollis-maximalis__syn118_psi_knockrbp_apa |  25 KB  | /home/oliver/code/Multicollis-maximalis/workspaces/syn118_psi_knockrbp_apa | remnants/Multicollis-maximalis__syn118_psi_knockrbp_apa/TOMB.md
 ```
 
 ---
 
-## 3. Already Deleted Locally (`DELETED_LOCAL` — `11` Repos / `2.31 GB` + `4` Tracks / `1.69 MB` Reclaimed)
+## 3. Already Deleted Locally (`DELETED_LOCAL` — `13` Repos / `3.82 GB` + `17` Tracks / `12.84 MB` Reclaimed)
 
 ```text
 weft-audit           |   1.77 GB reclaimed | git@github.com:ojr-projects/weft-audit.git           | tombs/weft-audit/TOMB.md
+RiboTriad            |   1.44 GB reclaimed | git@github.com:ojr-projects/RiboTriad.git            | tombs/RiboTriad/TOMB.md
 eccdna_investigation | 257.85 MB reclaimed | git@github.com:ojr-projects/eccdna_investigation.git | tombs/eccdna_investigation/TOMB.md
 weft-chimera         | 197.23 MB reclaimed | git@github.com:ojr-projects/weft-chimera.git         | tombs/weft-chimera/TOMB.md
+weft-qec             |  75.10 MB reclaimed | git@github.com:ojr-projects/weft-qec.git             | tombs/weft-qec/TOMB.md
 MonoPep              |  73.84 MB reclaimed | git@github.com:ojr-projects/MonoPep.git              | tombs/MonoPep/TOMB.md
 weft-scalefree       |   8.30 MB reclaimed | git@github.com:ojr-projects/weft-scalefree.git       | tombs/weft-scalefree/TOMB.md
 weft-microbe         |   5.73 MB reclaimed | git@github.com:ojr-projects/weft-microbe.git         | tombs/weft-microbe/TOMB.md
@@ -51,10 +41,23 @@ weft-rna             | 244 KB reclaimed    | git@github.com:ojr-projects/weft-rn
 ```
 
 ```text
-weft-hillclimb__02_weft_fiber    |   1.08 MB reclaimed | remnants/weft-hillclimb__02_weft_fiber/TOMB.md
-weft-hillclimb__07_weft_radon    | 625 KB reclaimed    | remnants/weft-hillclimb__07_weft_radon/TOMB.md
-weft-hillclimb__09_weft_snapback |   2 KB reclaimed    | remnants/weft-hillclimb__09_weft_snapback/TOMB.md
-weft-hillclimb__10_weft_dupguard |   2 KB reclaimed    | remnants/weft-hillclimb__10_weft_dupguard/TOMB.md
+Multicollis-maximalis__07_twinpeaks               |   3.22 MB reclaimed | remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md
+Multicollis-maximalis__12_ecdna_coset             |   2.38 MB reclaimed | remnants/Multicollis-maximalis__12_ecdna_coset/TOMB.md
+Multicollis-maximalis__cld319_bridge_rna_epistasis |   1.89 MB reclaimed | remnants/Multicollis-maximalis__cld319_bridge_rna_epistasis/TOMB.md
+weft-hillclimb__02_weft_fiber                     |   1.08 MB reclaimed | remnants/weft-hillclimb__02_weft_fiber/TOMB.md
+Multicollis-maximalis__cld721_p79_metabolome_geom |   1.04 MB reclaimed | remnants/Multicollis-maximalis__cld721_p79_metabolome_geom/TOMB.md
+Multicollis-maximalis__cld108_dms_floor_epistasis | 813 KB reclaimed    | remnants/Multicollis-maximalis__cld108_dms_floor_epistasis/TOMB.md
+weft-hillclimb__07_weft_radon                     | 625 KB reclaimed    | remnants/weft-hillclimb__07_weft_radon/TOMB.md
+Multicollis-maximalis__cld17_splicedrug_ortho_demix | 463 KB reclaimed    | remnants/Multicollis-maximalis__cld17_splicedrug_ortho_demix/TOMB.md
+Multicollis-maximalis__01_nhanes_extremal         | 440 KB reclaimed    | remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md
+Multicollis-maximalis__09_scalefree_me            | 356 KB reclaimed    | remnants/Multicollis-maximalis__09_scalefree_me/TOMB.md
+Multicollis-maximalis__10_scalefree_sga           | 308 KB reclaimed    | remnants/Multicollis-maximalis__10_scalefree_sga/TOMB.md
+Multicollis-maximalis__cld66_scp_mnar_factors     | 244 KB reclaimed    | remnants/Multicollis-maximalis__cld66_scp_mnar_factors/TOMB.md
+Multicollis-maximalis__cld670_yeast_complex_strain |  27 KB reclaimed    | remnants/Multicollis-maximalis__cld670_yeast_complex_strain/TOMB.md
+Multicollis-maximalis__cld571_crossnobis_gi       |  17 KB reclaimed    | remnants/Multicollis-maximalis__cld571_crossnobis_gi/TOMB.md
+Multicollis-maximalis__cld377_hiphop_moa_sim      |  16 KB reclaimed    | remnants/Multicollis-maximalis__cld377_hiphop_moa_sim/TOMB.md
+weft-hillclimb__09_weft_snapback                  |   2 KB reclaimed    | remnants/weft-hillclimb__09_weft_snapback/TOMB.md
+weft-hillclimb__10_weft_dupguard                  |   2 KB reclaimed    | remnants/weft-hillclimb__10_weft_dupguard/TOMB.md
 ```
 
 ---

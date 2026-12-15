@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T00:30:00Z",
+  "updated_at": "2026-12-15T10:20:00Z",
   "tombs": {
     "MonoPep": {
       "status": "DELETED_LOCAL",
@@ -23,7 +23,7 @@
       "one_line_verdict": "Additive-null audit showed 58% of Hs_DPP4's +0.0095 residual pairwise signal was fabricated by two-stage residualization leakage + mixed-scale GN early stopping; DO NOT CITE MonoPep_manuscript.pdf."
     },
     "RiboTriad": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "head_sha": "0daa659e7b677b5977a47485a5184f47e5b61157",
       "head_date": "2026-12-14T23:39:26+00:00",
       "kill_date": "2026-12-14",
@@ -41,7 +41,8 @@
         "tombs/RiboTriad/TOMB.md",
         "tombs/RiboTriad/KILL_REPORT.md"
       ],
-      "one_line_verdict": "Retired post-AUDIT 4: frozen v0.6 yeast acute eIF5Ad (17.2 nats/1k) & v1.0 3-AT Order-1 hold, yet human chronic KO collapsed Order-3 ~20x (0.84 vs +97.55 intra-guide), window x slot x pair dissolved tripeptide conservation (+0.06/-0.06), and shared NT inflated rho=0.9331; DO NOT CIRCULATE PDF."
+      "one_line_verdict": "Retired post-AUDIT 4: frozen v0.6 yeast acute eIF5Ad (17.2 nats/1k) & v1.0 3-AT Order-1 hold, yet human chronic KO collapsed Order-3 ~20x (0.84 vs +97.55 intra-guide), window x slot x pair dissolved tripeptide conservation (+0.06/-0.06), and shared NT inflated rho=0.9331; DO NOT CIRCULATE PDF.",
+      "deleted_local_at": "2026-12-15T10:15:00Z"
     },
     "chromatin-repair": {
       "status": "DELETED_LOCAL",
@@ -134,7 +135,7 @@
       "deleted_local_at": "2026-12-11T21:08:00Z",
       "remote_url": "git@github.com:ojr-projects/weft-epidemiology.git",
       "kill_category": "FAST_KILL_CP0",
-      "vault_status": "VAULT_FINAL = SEALED — NEVER OPENED (M. tb vault IDs used MIC-blind for <=50-SNP split only; N. gonorrhoeae non-US IDs untouched)",
+      "vault_status": "VAULT_FINAL = SEALED \u2014 NEVER OPENED (M. tb vault IDs used MIC-blind for <=50-SNP split only; N. gonorrhoeae non-US IDs untouched)",
       "source_bytes": 1969174,
       "tomb_bytes": 18709,
       "compression_ratio": 105.3,
@@ -174,7 +175,7 @@
       "deleted_local_at": "2026-12-11T21:08:00Z",
       "remote_url": "git@github.com:ojr-projects/weft-microbe.git",
       "kill_category": "FAST_KILL_CP1",
-      "vault_status": "VAULT_FINAL = SEALED — NEVER OPENED (BC/kp untouched, GSE95211 vault species never extracted, B. subtilis mod 5 in {3,4} blocked)",
+      "vault_status": "VAULT_FINAL = SEALED \u2014 NEVER OPENED (BC/kp untouched, GSE95211 vault species never extracted, B. subtilis mod 5 in {3,4} blocked)",
       "source_bytes": 6005790,
       "tomb_bytes": 17549,
       "compression_ratio": 342.2,
@@ -186,7 +187,7 @@
       "one_line_verdict": "Closed at CP1: Gate 3 hard-killed (RNA terminator jitter & negative RNAfold dR2), Arm 1A failed (2/3 internal spacer hits, 0 outer-flank), Arm 1B closed (log-additive G-count scale drift R2=0.457)."
     },
     "weft-qec": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "head_sha": "04dfaf45e2ba058fc201964537c6d2dc283cf59a",
       "head_date": "2026-12-11T11:48:35+00:00",
       "kill_date": "2026-12-11",
@@ -202,7 +203,8 @@
         "tombs/weft-qec/TOMB.md",
         "tombs/weft-qec/KILL_REPORT.md"
       ],
-      "one_line_verdict": "Parked as archived technical note: parity-moment inversion independently exists in 2022-2026 QEC literature (max |dp| = 1.34e-5), real Willow/Sycamore runs are burst-sparse, and R6 decoding gain (-0.23%) is modest."
+      "one_line_verdict": "Parked as archived technical note: parity-moment inversion independently exists in 2022-2026 QEC literature (max |dp| = 1.34e-5), real Willow/Sycamore runs are burst-sparse, and R6 decoding gain (-0.23%) is modest.",
+      "deleted_local_at": "2026-12-15T10:15:00Z"
     },
     "weft-ribo": {
       "status": "DELETED_LOCAL",
@@ -352,7 +354,7 @@
       "one_line_verdict": "Ledger of 12 sequence-science triage kills (gnomAD short-read, SPRIGHT, binarized 20-AA, shallow Fiber-seq, etc.) and 32 cross-domain straight-up drops."
     },
     "Multicollis-maximalis__01_nhanes_extremal": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "6d5bca559a8bd2081b68b0e77f37ef8b610f5d50",
@@ -369,7 +371,7 @@
       "one_line_verdict": "Clean v0.1 kill: ambulatory NHANES biomarkers are near-Gaussian in tails (nu=22.79, 0/298 strict pairs) and M_base saturates 5-yr mortality (C=0.8742, HR dC=-0.0001, LightGBM-Cox dC=-0.0056)."
     },
     "Multicollis-maximalis__07_twinpeaks": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "6d5bca559a8bd2081b68b0e77f37ef8b610f5d50",
@@ -386,7 +388,7 @@
       "one_line_verdict": "Dropped post-AUDIT 1 + pure-Go dual probe (16.21m): Epistasis-dd triggered 51 BH FPs under 89% floor null & lost to S309/Linear2D; Jenga_AnisoGP swept 5/5 sparse N=500 (0.86-0.98)."
     },
     "Multicollis-maximalis__09_scalefree_me": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "f56bf13b1b052cab6530fbd91b54c682af496a39",
@@ -403,7 +405,7 @@
       "one_line_verdict": "Killed at v0.05 on Bloom 2015: Rank-INT left only 1.6-3.3% mirage over ScaleFree-InvTrans (0/20 floor flags), all k=3 methods gave negative OOF delta-rho, while Null_FwdLink separated ForwardSIM (0.025) from all inverse links (0.33-0.36)."
     },
     "Multicollis-maximalis__10_scalefree_sga": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "f56bf13b1b052cab6530fbd91b54c682af496a39",
@@ -436,7 +438,7 @@
       "one_line_verdict": "Ledger of QEC-07 (Hamming d=4), QEC-08 (odds-ratio/single-enhancer CRISPRi), 6 QEC-to-genomics Translate-Back rejections, W1-C2C-04 supersession, ~14 v2/v3 forensic kills, and v1/v3 Card-Polish Illusion protocol discards."
     },
     "Multicollis-maximalis__cld108_dms_floor_epistasis": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "870ccd03501b09daeff2ec540244eb11d29b8368",
@@ -453,7 +455,7 @@
       "one_line_verdict": "Killed at v0.1 on MaveDB: 2018 Unwt-ForwardSIM already calibrates Task A nulls (FWER<=0.025) & captures 97.7-99.99% RMSE gain, while Box-Cox/Raw beat all P-02 models on ClinVar; P-02 now 0/3."
     },
     "Multicollis-maximalis__cld17_splicedrug_ortho_demix": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "870ccd03501b09daeff2ec540244eb11d29b8368",
@@ -470,7 +472,7 @@
       "one_line_verdict": "Killed at v0.1 on ELP1 MPSA: 97.7% sat at <=1% PSI floor leaving N=138 common interior and R2_rep(rg-nvs)=0.0062, MonoRank2 tied 1D SIM (5/6), and 0 dd hits; endogenous GSE221868 RNA-seq untouched."
     },
     "Multicollis-maximalis__cld319_bridge_rna_epistasis": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "870ccd03501b09daeff2ec540244eb11d29b8368",
@@ -487,7 +489,7 @@
       "one_line_verdict": "Killed at v0.1 on IS621 MOESM3: B3_AdditiveSIM + Woodbury CR3 collapsed 36/36 Bonferroni pairs & 94.0% Donor quartets to 0/36 BH (p_cr3=0.9849/0.8609, CV dR2=+0.0002), spawning 11_bridge_rna_biophysics."
     },
     "Multicollis-maximalis__cld66_scp_mnar_factors": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "runtime_dep_warning": "docs/triage/PRIMITIVES_REGISTRY.md (P-65 code_ref)",
       "parent_repo": "Multicollis-maximalis",
@@ -505,7 +507,7 @@
       "one_line_verdict": "Killed at v0.1.2 on nPOP SCP: 66% missingness shrunk Hajek N_eff to 16.7-44.4 so IPW variance lost to Mean-SVD/SoftImpute/CC-PCA/HKNN while C2_AUC=1.000 saturated; P-65 Go kernel salvaged REUSABLE_KERNEL."
     },
     "Multicollis-maximalis__12_ecdna_coset": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "d6df403e20e2ae6d40f4399815ccde374fb1dbe2",
@@ -522,7 +524,7 @@
       "one_line_verdict": "Dropped post-AUDIT 1A/1B: 59/59 AA graphs already flow-balanced (<=3.78e-6, sigma=0.080 inert), 45.8% hit pruning sentinel gap=1000.0, and AC 2.0.1 native cc_margin/median_feature_CN swept Coset on DEV FISH & CoRAL."
     },
     "Multicollis-maximalis__cld377_hiphop_moa_sim": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "d6df403e20e2ae6d40f4399815ccde374fb1dbe2",
@@ -539,7 +541,7 @@
       "one_line_verdict": "Phase-0 kill on Lee/Hoepfner yeast HIPHOP: dead portals/TAG4 .CEL-only/gated Dryad, Barazandeh 2022 + BEAN-counter/GIT scoop, and MDR hubs are rank-r not 1D link; P-02 drops to 0/4."
     },
     "Multicollis-maximalis__cld571_crossnobis_gi": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "d6df403e20e2ae6d40f4399815ccde374fb1dbe2",
@@ -556,7 +558,7 @@
       "one_line_verdict": "Phase-0 scoop kill on Replogle/Norman Perturb-seq: EFAAR/OCCAM PCA+TVN (44.67% vs 46.15%) + scPerturb + Shesha leave ~1.5-pt gap alongside null-vs-null inversion, 1-guide design, and Q=I."
     },
     "Multicollis-maximalis__cld670_yeast_complex_strain": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "d6df403e20e2ae6d40f4399815ccde374fb1dbe2",
@@ -573,7 +575,7 @@
       "one_line_verdict": "Phase-0 scoop & feasibility kill on 1,011 yeast proteomes: Muenzner 2024 + <4% imputed Teyssonniere starve P-23; spinoffs NARROW_GAP due to 4,554/4,699 n_k=1 5K KOs & 77.7% trans-hotspot pQTLs."
     },
     "Multicollis-maximalis__cld721_p79_metabolome_geom": {
-      "status": "FLAGGED_FOR_DELETION",
+      "status": "DELETED_LOCAL",
       "deletable": true,
       "parent_repo": "Multicollis-maximalis",
       "parent_head_sha": "d6df403e20e2ae6d40f4399815ccde374fb1dbe2",
@@ -588,6 +590,40 @@
         "remnants/Multicollis-maximalis__cld721_p79_metabolome_geom/KILL_REPORT.md"
       ],
       "one_line_verdict": "Killed at v0.05 on muller2022/CAMP/CCLE: rCCA beat Procrustes-Bures 7/7 LOCO (+0.0532), pooled Crossnobis inflated 3.5x on uneven FRANZOSA (vs flat E-distance/Ref-Crossnobis), CAMP-CCLE null; Go kernel in kernels/go/p79_crossnobis_bures/."
+    },
+    "Multicollis-maximalis__06_msms_phys": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "c0efe4c3e29175120b83a67aa73bfce273237d78",
+      "source_subpath": "workspaces/06_msms_phys",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (97,128 peps / 1.57M spectra) & VAULT_FINAL (97,047 / 1.57M) = 100% SEALED UNTOUCHED",
+      "source_bytes": 2943751,
+      "tomb_bytes": 17112,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__06_msms_phys/TOMB.md",
+        "remnants/Multicollis-maximalis__06_msms_phys/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Dropped post-v0.05 on ProteomeTools DEV (3.14M spectra): smooth d=5 bilinear lost 2.3x-6.3x to sparse 20x20 on every arm, HCD vs CID (>0.35 m/z) was 97.3% 1D/local, and Prosit/FastSpel saturate SA~0.90-0.92 vs linear 0.58-0.63 (no ETD)."
+    },
+    "Multicollis-maximalis__syn118_psi_knockrbp_apa": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "c0efe4c3e29175120b83a67aa73bfce273237d78",
+      "source_subpath": "workspaces/syn118_psi_knockrbp_apa",
+      "kill_date": "2026-12-15",
+      "kill_category": "PRE_EXEC_KILL",
+      "vault_status": "100% VIRGIN / 0 outcomes touched / 0 vault splits created",
+      "source_bytes": 25884,
+      "tomb_bytes": 11141,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__syn118_psi_knockrbp_apa/TOMB.md",
+        "remnants/Multicollis-maximalis__syn118_psi_knockrbp_apa/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Phase-0 fast-kill on Psi x KnockRBP APA/AS: Martinez 2022/Rodell 2026 scoop + PUS-KD/BIDSEQ_QUANT cell-line disjointness (0 K562/HepG2 sites) + DRS_DIRECTRMDB 0.5%/6.6% POISONED_TRAP + Arabidopsis GSE201841 mismatch."
     }
   },
   "exclusions": {
@@ -597,7 +633,7 @@
     },
     "Multicollis-maximalis": {
       "category": "multi_workspace_active",
-      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, 12_ecdna_coset, cld108_dms_floor_epistasis, cld17_splicedrug_ortho_demix, cld319_bridge_rna_epistasis, cld377_hiphop_moa_sim, cld571_crossnobis_gi, cld66_scp_mnar_factors, cld670_yeast_complex_strain, cld721_p79_metabolome_geom, triage_graveyard) harvested into remnants/ without flagging parent repo."
+      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 06_msms_phys, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, 12_ecdna_coset, cld108_dms_floor_epistasis, cld17_splicedrug_ortho_demix, cld319_bridge_rna_epistasis, cld377_hiphop_moa_sim, cld571_crossnobis_gi, cld66_scp_mnar_factors, cld670_yeast_complex_strain, cld721_p79_metabolome_geom, syn118_psi_knockrbp_apa, triage_graveyard) harvested into remnants/ without flagging parent repo."
     },
     "weft-hillclimb": {
       "category": "multi_workspace_active",

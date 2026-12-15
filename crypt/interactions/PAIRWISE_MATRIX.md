@@ -1,6 +1,6 @@
 # Pairwise Graveyard Interaction & Compatibility Matrix (`crypt/interactions/PAIRWISE_MATRIX.md`)
 
-> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`37`** corpses (`13` tombs + `24` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
+> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`45`** corpses (`13` tombs + `32` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
 
 ---
 
@@ -45,6 +45,14 @@
 | **[`idv2_01_hdx_ex2`](Multicollis-maximalis__idv2_01_hdx_ex2.md)** | `L03`, `L04`, `L05`, `L08` | Phase-0 HDX-MS harvest (`18` 2006–2026 sources, `F=0.7` / `pH 6–8` traps, `Kan`/`HXEnsemble` floors) | `× cld377` + `cld571` (`L03`/`L04` Phase-0 scoop veto); `× cld670` + `syn118` (`L05` `N=16/25` ceiling); `× Multicollis triage` (`v2` Card-Polish Illusion) |
 | **[`syn115_119_psi_recoding_adar`](Multicollis-maximalis__syn115_119_psi_recoding_adar.md)** | `L03`, `L04`, `L05` | Pure-Go MH + `RNAfold 501-nt` triplet `(5', A, 3')` extractor, `Alu vs NON_ALU` spatial gradient audit | `× syn118_psi_knockrbp_apa` (shared `DRS_DIRECTRMDB` trap + `GSE201841` fix); `× eccdna_investigation` (`L03` unique-kmer boundary trap); `× RiboTriad` (`CDS Ψ`) |
 | **[`syn120_mirna_chromatin_processing`](Multicollis-maximalis__syn120_mirna_chromatin_processing.md)** | `L02`, `L05`, `L08` | Pure-Go `CLR` Ridge + `LeftCensoredAFT`, `2`-axis locus/study vault, `5p/3p` algebraic cancellation proof | `× MonoPep` (`7.6%` weak-nuisance residualization leakage); `× cld66` (`P-190 CAFT` zero-inflation); `× RiboTriad`/`06_msms_phys` (`5p/3p` internal denominator) |
+| **[`05_del_synergy`](Multicollis-maximalis__05_del_synergy.md)** | `L03`, `L04`, `L05` | Phase-0 3-cycle DEL truncation proof + `KinDEL`/`CA-DEL` metadata & 3D pose triage | `× idv2_01_hdx_ex2` + `cld377` (`L04`/`L05` Phase-0 veto); `× cld844_pmhub_plant_metabolome` (`L03` partial-product/adduct leakage) |
+| **[`cld823_comp_susie_panel`](Multicollis-maximalis__cld823_comp_susie_panel.md)** | `L01`, `L04`, `L05`, `L06` | `MAGE`/`Tahoe`/`CHyMErA` raw-count HTTP extractors (`NA11919` swap fix), `go_probe` `crumblr` vs `Comp-SuSiE` (`P-191`) | `× cld823s1` (`Tahoe` survival child); `× 09_scalefree_me` (`RankINT` `-20.0 / -15126` MNLL); `× cld66` (`TRACK_LOCAL_CODE` cleanup) |
+| **[`cld823s1_tahoe_survival_deconfound`](Multicollis-maximalis__cld823s1_tahoe_survival_deconfound.md)** | `L03`, `L05` | Pure-Go `M2_ResistantAnchor` + `2D`-CV orthogonalization against `PRISM 24Q2/19Q4` & `GDSC1/2` | `× cld823` (parent); `× weft-audit` (`24h` `Tahoe` vs `72–120h` survival = `HARPE` mismatch); `× cld721` (`r = 0.293` rep ceiling) |
+| **[`cld834_witness_concatemer_panel`](Multicollis-maximalis__cld834_witness_concatemer_panel.md)** | `L02`, `L05`, `L06` | **`PRIM-21`** (`P-192` `kernels/go/p192_witness_schur/`: `k_W<=2048+` + `Z_W` LSI + exact/SP `2^3` Schur LRT) | `× weft-qec` + `Multicollis triage` (`QEC-08` solved); `× cld834s1` (`HiPore-C` child); `× 02_weft_fiber` (`2-way k_W` `DNA×snRNA` spinoff) |
+| **[`cld834s1_hiporec_single_mol_5mc`](Multicollis-maximalis__cld834s1_hiporec_single_mol_5mc.md)** | `L02`, `L03`, `L05` | **`PRIM-22`** (`P-193` `kernels/go/p193_caliper_deatten/`: 4D 1:1 caliper, hat-matrix DoF de-atten., cell-rank flip null) | `× cld834` (parent); `× syn115_119` (short-read/bisulfite chimera trap); `× cld66` (`MNAR` coverage-degree bias) |
+| **[`cld844_pmhub_plant_metabolome`](Multicollis-maximalis__cld844_pmhub_plant_metabolome.md)** | `L03`, `L04` | Open `LOTUS+WCVP+MassSpecGym+MassBank+GNPS` (`5,967` `IK14`s), `deglycosylate.py`, `P-162 NL-DAG` & `RRKM` Go engine | `× 06_msms_phys` (discrete peptides vs `RRKM` small-mol glycosides); `× syn118` (`PMhub` quarantine); `× RiboTriad` (`aglycone_ik14` split) |
+| **[`cld858_cfdna_nuclease_coupling`](Multicollis-maximalis__cld858_cfdna_nuclease_coupling.md)** | `L03`, `L04`, `L05` | Live ENA/BioSample XML `29`-run `PRJNA842499` audit (`[REFUTES S06]`), EGA Murine Plasma catalog | `× weft-forensics` + `MEDITATIONS.md` (directly refutes `S06` on `PRJNA842499`); `× syn118` (Phase-0 live metadata provenance gate) |
+| **[`cld874_rlbase_rloop_deconv`](Multicollis-maximalis__cld874_rlbase_rloop_deconv.md)** | `L03`, `L04`, `L05` | `P-196` `+RNH` yield-collapse scaler (`gamma=0.7825`, `4/4 > B2`), `RLBase` `Cut/Null` audit | `× weft-audit` + `syn120` (`B0` Chrom+Expr beats `P50/60/197/26`); `× 12_ecdna` + `06_msms_phys` (`P-196` noise vs `B1` raw) |
 
 ---
 

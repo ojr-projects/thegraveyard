@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T11:44:44Z",
+  "updated_at": "2026-12-15T19:06:46Z",
   "tombs": {
     "MonoPep": {
       "status": "DELETED_LOCAL",
@@ -675,6 +675,143 @@
         "remnants/Multicollis-maximalis__syn120_mirna_chromatin_processing/KILL_REPORT.md"
       ],
       "one_line_verdict": "Fast-kill at v0.05 on miRNATissueAtlas 2027 x ChIP-Atlas BED05: HostTSS R2=0.0763 leaves ~92% residual noise, tRF fails perm (p=0.3936, 94.9% zeros), organoid dY_chrom<=0%; Test 2 proves 5p/3p cancels chromatin (0.0%, M. mulatta spinoff)."
+    },
+    "Multicollis-maximalis__05_del_synergy": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/05_del_synergy",
+      "kill_date": "2026-12-15",
+      "kill_category": "PRE_EXEC_KILL",
+      "vault_status": "100% VIRGIN / 0 outcomes touched / 0 vault splits / 0 multi-GB parquets downloaded",
+      "source_bytes": 32054,
+      "tomb_bytes": 13661,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__05_del_synergy/TOMB.md",
+        "remnants/Multicollis-maximalis__05_del_synergy/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Phase-0 fast-kill on KinDEL DEL synergy/selectivity: deldenoiser/DELi/DEL-Compose saturation, 3-cycle AB truncation degeneracy across 190 C_k tags, 1M-slice bias, and n=33/49 unpaired off-DNA M4-pre cliff."
+    },
+    "Multicollis-maximalis__cld823_comp_susie_panel": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "runtime_dep_warning": "docs/triage/PRIMITIVES_REGISTRY.md (P-191 TRACK_LOCAL_CODE code_ref)",
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/cld823_comp_susie_panel",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED UNTOUCHED (MAGE, Tahoe 344/321, CHyMErA 128)",
+      "source_bytes": 569506,
+      "tomb_bytes": 21944,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld823_comp_susie_panel/TOMB.md",
+        "remnants/Multicollis-maximalis__cld823_comp_susie_panel/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Falsified at v0.05 on MAGE/Tahoe/CHyMErA: crumblr-SuSiE swept held-out MNLL (+2.348 MAGE, +8564 Tahoe) & K=50 ghosts (2.2% vs Comp-SuSiE 96.1% due to O(1/K) CLR decay & overdispersion); CHyMErA 0 CSs; RankINT -20.0/-15126."
+    },
+    "Multicollis-maximalis__cld823s1_tahoe_survival_deconfound": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/cld823s1_tahoe_survival_deconfound",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (344 wells) & VAULT_FINAL (321 wells) = 100% SEALED UNTOUCHED; 0 Stage-2 scRNA shards downloaded",
+      "source_bytes": 491868,
+      "tomb_bytes": 20749,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld823s1_tahoe_survival_deconfound/TOMB.md",
+        "remnants/Multicollis-maximalis__cld823s1_tahoe_survival_deconfound/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Stage-1 hard-gate fast-kill on Tahoe-100M 24h counts: coarse drug potency r=0.555, yet line interaction failed PRISM 24Q2 (r_int=0.019, Strict 6-plate -0.006), EGFR/BRAF controls (0.543/0.447), plate6/14 rep (r=0.293), and PRISM-perp-GDSC (0.042)."
+    },
+    "Multicollis-maximalis__cld834_witness_concatemer_panel": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/cld834_witness_concatemer_panel",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV & VAULT_FINAL = 100% SEALED UNTOUCHED across all 4 axes (QEC-08 untouched)",
+      "source_bytes": 1871336,
+      "tomb_bytes": 16594,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld834_witness_concatemer_panel/TOMB.md",
+        "remnants/Multicollis-maximalis__cld834_witness_concatemer_panel/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Dropped at v0.1: P-192 crushed RD-SPRITE trans nulls (1.000->0.012) & ACTD (74%), yet 3-way Schur stripped Bhat 2024 causal 2-way DNA-snRNA speckle mediation on mESC 5EU (-0.033 vs +0.075); Multiome WithinCT null; P-192 salvaged to kernels/go/."
+    },
+    "Multicollis-maximalis__cld834s1_hiporec_single_mol_5mc": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/cld834s1_hiporec_single_mol_5mc",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (1,057 nuclei) & VAULT_FINAL (1,094 nuclei) = 100% SEALED UNTOUCHED (QEC-08 untouched)",
+      "source_bytes": 3706097,
+      "tomb_bytes": 20128,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld834s1_hiporec_single_mol_5mc/TOMB.md",
+        "remnants/Multicollis-maximalis__cld834s1_hiporec_single_mol_5mc/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Dropped at v0.2 on 2,087 DEV GSE130711 sn-m3C-seq nuclei: P-193 4D caliper + DoF de-atten killed 25kb Loop mCG (-0.94 Z LowCov artifact) & Neuron mCH (+0.85 Z), while Glia negative controls exploded (+3.10/+2.61 Z) from chimeric bisulfite bleed; P-193 salvaged."
+    },
+    "Multicollis-maximalis__cld844_pmhub_plant_metabolome": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/cld844_pmhub_plant_metabolome",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (128 fam / 1,110 IK14) & VAULT_FINAL (135 / 1,171) = 100% SEALED UNTOUCHED",
+      "source_bytes": 1366410,
+      "tomb_bytes": 17826,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld844_pmhub_plant_metabolome/TOMB.md",
+        "remnants/Multicollis-maximalis__cld844_pmhub_plant_metabolome/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Dropped at v0.05: PMhub quarantined (77% CFM-ID + EoC); raw LOTUS B1 (0.1752) beat P-199 (-0.52%), 73% cores diluted overall M3 (-0.43%), yet P-162 gained +4.04% Aglycone-Core Top-1 on 2,149 glycosides."
+    },
+    "Multicollis-maximalis__cld858_cfdna_nuclease_coupling": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/cld858_cfdna_nuclease_coupling",
+      "kill_date": "2026-12-15",
+      "kill_category": "PRE_EXEC_KILL",
+      "vault_status": "100% VIRGIN / 0 FASTQ or BAM downloaded / 0 outcomes touched",
+      "source_bytes": 35454,
+      "tomb_bytes": 11689,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld858_cfdna_nuclease_coupling/TOMB.md",
+        "remnants/Multicollis-maximalis__cld858_cfdna_nuclease_coupling/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Phase-0 kill refuting S06 PRJNA842499 plan: ENA/BioSample audit proved PRJNA842499 is urinary cfDNA (43.4% DNASE1, 0 Dffb-/-, n=3 all-female Dnase1l3-/-), plasma KOs sit in EGA, and Cell Genomics/Nat Methods 2026 already occupy end-coupling."
+    },
+    "Multicollis-maximalis__cld874_rlbase_rloop_deconv": {
+      "status": "FLAGGED_FOR_DELETION",
+      "deletable": true,
+      "parent_repo": "Multicollis-maximalis",
+      "parent_head_sha": "b271c58303a110e2a53792922965dc1dd040108c",
+      "source_subpath": "workspaces/cld874_rlbase_rloop_deconv",
+      "kill_date": "2026-12-15",
+      "kill_category": "FAST_KILL_SUBTRACK",
+      "vault_status": "VAL_DEV (6 chroms, 29.0% bp), VAULT_FINAL (5 chroms, 15.3% bp), & U2OS/HCT116 = 100% SEALED UNTOUCHED",
+      "source_bytes": 409141,
+      "tomb_bytes": 16195,
+      "tomb_files": [
+        "remnants/Multicollis-maximalis__cld874_rlbase_rloop_deconv/TOMB.md",
+        "remnants/Multicollis-maximalis__cld874_rlbase_rloop_deconv/KILL_REPORT.md"
+      ],
+      "one_line_verdict": "Dropped at v0.05 on NON_QMRLFS_LOW_GSKEW: 5-RE steps absent in RLBase bigWigs (Cut/Null 0.94-1.02x -> P-197 fails), B0/B3 & R-loopBase v2.0 sweep P50/60/197/26; P-196 beat naive +RNH 4/4 yet trailed raw B1."
     }
   },
   "exclusions": {
@@ -684,7 +821,7 @@
     },
     "Multicollis-maximalis": {
       "category": "multi_workspace_active",
-      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 06_msms_phys, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, 12_ecdna_coset, cld108_dms_floor_epistasis, cld17_splicedrug_ortho_demix, cld319_bridge_rna_epistasis, cld377_hiphop_moa_sim, cld571_crossnobis_gi, cld66_scp_mnar_factors, cld670_yeast_complex_strain, cld721_p79_metabolome_geom, idv2_01_hdx_ex2, syn115_119_psi_recoding_adar, syn118_psi_knockrbp_apa, syn120_mirna_chromatin_processing, triage_graveyard) harvested into remnants/ without flagging parent repo."
+      "reason": "Active multi-workspace repo; killed sub-tracks (01_nhanes_extremal, 05_del_synergy, 06_msms_phys, 07_twinpeaks, 09_scalefree_me, 10_scalefree_sga, 12_ecdna_coset, cld108_dms_floor_epistasis, cld17_splicedrug_ortho_demix, cld319_bridge_rna_epistasis, cld377_hiphop_moa_sim, cld571_crossnobis_gi, cld66_scp_mnar_factors, cld670_yeast_complex_strain, cld721_p79_metabolome_geom, cld823_comp_susie_panel, cld823s1_tahoe_survival_deconfound, cld834_witness_concatemer_panel, cld834s1_hiporec_single_mol_5mc, cld844_pmhub_plant_metabolome, cld858_cfdna_nuclease_coupling, cld874_rlbase_rloop_deconv, idv2_01_hdx_ex2, syn115_119_psi_recoding_adar, syn118_psi_knockrbp_apa, syn120_mirna_chromatin_processing, triage_graveyard) harvested into remnants/ without flagging parent repo."
     },
     "weft-hillclimb": {
       "category": "multi_workspace_active",

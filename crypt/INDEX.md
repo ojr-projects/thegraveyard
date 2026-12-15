@@ -13,7 +13,7 @@
 
 ## 1. Fresh-Dead Interaction Queue (Priority 1)
 
-Every entry in `GRAVEYARD_MANIFEST.json` (`13` whole-repo tombs + `24` harvested track remnants = `37` corpses) must have a verified interaction page in [`crypt/interactions/`](interactions/PAIRWISE_MATRIX.md). Newly compacted tombs (`fresh_dead`) are audited first against all existing corpses.
+Every entry in `GRAVEYARD_MANIFEST.json` (`13` whole-repo tombs + `32` harvested track remnants = `45` corpses) must have a verified interaction page in [`crypt/interactions/`](interactions/PAIRWISE_MATRIX.md). Newly compacted tombs (`fresh_dead`) are audited first against all existing corpses.
 
 ### Whole-Repo Tombs (`tombs/`)
 1. **[`MonoPep`](interactions/MonoPep.md)** — Protein DMS/proteomics monotonicity, `Theorem G7b` residualization mirage & `R&R` sparsity (**`DELETED_LOCAL`**, `73.84 MB` reclaimed)
@@ -55,6 +55,14 @@ Every entry in `GRAVEYARD_MANIFEST.json` (`13` whole-repo tombs + `24` harvested
 35. **[`Multicollis-maximalis__idv2_01_hdx_ex2`](interactions/Multicollis-maximalis__idv2_01_hdx_ex2.md)** — Phase-0 HDX-MS kill: `Kan Dec 2026` / `HXEnsemble` / `LMEFold 0.831` crowding, `Zenodo 15426072` `F=0.7` & `pH 6–8` traps, `16` NMR / `25` complex ceiling (`FLAGGED_FOR_DELETION`)
 36. **[`Multicollis-maximalis__syn115_119_psi_recoding_adar`](interactions/Multicollis-maximalis__syn115_119_psi_recoding_adar.md)** — `TransCODE`/`REDIportal v3` × `Ψ` `v0.05` kill: `1–4` stop `Ψ` (`0/30` MH hits), `DRS_DIRECTRMDB 4.85–9.75%`, short-read Alu-edge artifact (`FLAGGED_FOR_DELETION`)
 37. **[`Multicollis-maximalis__syn120_mirna_chromatin_processing`](interactions/Multicollis-maximalis__syn120_mirna_chromatin_processing.md)** — `miRNATissueAtlas 2027` × `ChIP-Atlas` `v0.05` kill: `7.6%` `R²` residual ceiling, `tRF` `p=0.39`, organoids `<= 0%`; `5p/3p` cancels chromatin (`0.0%`, `M. mulatta` spinoff) (`FLAGGED_FOR_DELETION`)
+38. **[`Multicollis-maximalis__05_del_synergy`](interactions/Multicollis-maximalis__05_del_synergy.md)** — Phase-0 `KinDEL` kill (`31.3 KB`): `DEL-Compose`/`deldenoiser` crowding, `3`-cycle `AB` truncation synergy & `n=33/49` off-DNA cliff (`FLAGGED_FOR_DELETION`)
+39. **[`Multicollis-maximalis__cld823_comp_susie_panel`](interactions/Multicollis-maximalis__cld823_comp_susie_panel.md)** — `P-191 Comp-SuSiE` `v0.05` kill (`MAGE`/`Tahoe`/`CHyMErA`): `crumblr-SuSiE` wins (`2.2%` vs `96.1%` K=50 ghosts, `O(1/K)` decay, `RankINT -15k`, **`[DEP: P-191]`**) (`FLAGGED_FOR_DELETION`)
+40. **[`Multicollis-maximalis__cld823s1_tahoe_survival_deconfound`](interactions/Multicollis-maximalis__cld823s1_tahoe_survival_deconfound.md)** — `Tahoe-100M` Stage-1 kill: coarse `r=0.555`, yet `PRISM24 r_int=0.019`, `plate6/14 r=0.293` & `24h` pre-death timing (`FLAGGED_FOR_DELETION`)
+41. **[`Multicollis-maximalis__cld834_witness_concatemer_panel`](interactions/Multicollis-maximalis__cld834_witness_concatemer_panel.md)** — `P-192` `v0.1` kill: crushed `RD-SPRITE` *trans* null (`1.000->0.012`), yet 3-way Schur stripped 2-way `DNA–snRNA` speckle mediation (`-0.033 vs +0.075`); `P-192` saved (`FLAGGED_FOR_DELETION`)
+42. **[`Multicollis-maximalis__cld834s1_hiporec_single_mol_5mc`](interactions/Multicollis-maximalis__cld834s1_hiporec_single_mol_5mc.md)** — `GSE130711` `sn-m3C-seq` `v0.2` kill: `0.398` MNAR + chimeric bisulfite `Glia mCH` explosion (`+3.10 Z`, `O/E<=1` `+2.61 Z`); `P-193` saved (`FLAGGED_FOR_DELETION`)
+43. **[`Multicollis-maximalis__cld844_pmhub_plant_metabolome`](interactions/Multicollis-maximalis__cld844_pmhub_plant_metabolome.md)** — `LOTUS`+MS2 `v0.05` kill: `PMhub` quarantined (`77% CFM-ID`), `P-199` lost (`-0.52%`), yet `P-162` glycoside `Aglycone-Core +4.04%` (`FLAGGED_FOR_DELETION`)
+44. **[`Multicollis-maximalis__cld858_cfdna_nuclease_coupling`](interactions/Multicollis-maximalis__cld858_cfdna_nuclease_coupling.md)** — Phase-0 `PRJNA842499` kill (refutes `S06` plan): urinary ≠ plasma (`EGAS00001*`), `0` `Dffb-/-`, `n=3` female `Dnase1l3-/-`, `43.4% DNASE1` (`FLAGGED_FOR_DELETION`)
+45. **[`Multicollis-maximalis__cld874_rlbase_rloop_deconv`](interactions/Multicollis-maximalis__cld874_rlbase_rloop_deconv.md)** — `RLBase` `v0.05` kill (`399 KB`): `5-RE` step absent (`0.94–1.02x`), `B0`/`B3` + `R-loopBase v2.0` sweep `P50/60/197/26`, `P-196` beats naive `+RNH` `4/4` yet trails `B1` (`FLAGGED_FOR_DELETION`)
 
 ---
 

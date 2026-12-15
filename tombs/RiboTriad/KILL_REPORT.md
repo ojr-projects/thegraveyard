@@ -1,0 +1,82 @@
+# `KILL_REPORT.md` — `RiboTriad` (`CONFIRMATORY_PARKED`, 2026-12-14)
+
+> [!CAUTION]
+> **DO NOT CIRCULATE `manuscript/RiboTriad_manuscript.pdf` OR CLAIM CROSS-KINGDOM TRIPEPTIDE CONSERVATION / HUMAN ORDER-3 / COMPARATOR SUPERIORITY.**
+> While integrity and anti-leakage passed across **`AUDIT 1`–`AUDIT 4`** (`verify_ribotriad_integrity.py` `142/142 PASS`, `verify_v10_audit4_parity.py` `101/101 PASS`, `unittest` `10/10 OK`), Claude Fable 5.2's read-only **`AUDIT 4`** adjudication ([`docs/audit/AUDIT_LOG_RIBOTRIAD_V10.md`](docs/audit/AUDIT_LOG_RIBOTRIAD_V10.md)) issued **`FAIL` on claim discipline (`6 [BLOCKING]`, `5 [WORDING]`)**:
+> - **What remains verified and intact:** Frozen `v0.6` yeast acute `eIF5A` degron (`GSE89704`, `30/30` primary gated claims PASS jointly on `1,264` primary and `1,234` AA-7mer-purged ORFs; `17.2` Order-3 nats per `1,000` held-out sites) and `v1.0` `GSE115162` `3-AT` Order-1 histidine specificity control (`o1_vs_null = +8,972.54`, `(0):CAT 15.62x`, `(0):CAC 8.64x`, `AUROC = 1.0`).
+> - **What MUST NOT be claimed:** (1) human `EIF5A`/`DOHH` Order-3 confirmation (`0.84`/`0.45` nats/1k vs `+97.55` intra-guide variance); (2) tripeptide-level yeast→human conservation (position-correct `window × slot × residue` + `window × pair` residualization collapses to `+0.06 / -0.06`; shared signal is single-residue + `(-2,-1)` E–P pair upstream at `(-3,-2,-1)`); (3) unadjusted `rho = 0.9331` `EIF5A`–`DOHH` concordance without disjoint-library controls (`0.47–0.67`); or (4) superiority over published comparators (`Ribo-DT` / `Riboformer` / `GBDT` / `MLP_3seed`) based on untuned single-config `80%`-train baselines.
+
+---
+
+## 1. Metadata, Provenance & Vault Status
+
+| Field | Value |
+|---|---|
+| **Repository** | `RiboTriad` (`git@github.com:ojr-projects/RiboTriad.git`) |
+| **Upstream Lineage** | Promoted from `weft-hillclimb` Track `05_weft_ribo` (`58bd9a4` → `350e7b1` → `9174935` → `9819ec3`) |
+| **Key Commit / Tag Chain** | `350e7b1` (`v0.6` `VAULT_FINAL` raw) → `d65a565` (`v1.0-prereg` tag `69ca33d6`) → `3ca8f00` (`AUDIT 4` handoff) → `e02a9ad` (`AUDIT 4` log) |
+| **Kill / Retirement Date** | `2026-12-14` |
+| **Kill Category** | **`CONFIRMATORY_PARKED`** (Clean integrity/anti-leakage across all audits; retired post-`AUDIT 4` on scientific ceiling & opportunity-cost triage) |
+| **Vault / Split Status** | `DEV` / `VAL_DEV` / `VAULT_FINAL` **spent** across `GSE89704` (`v0.6`), `GSE91064` (5PSeq), `GSE115162` (`3-AT`), and `GSE132007` (human `EIF5A`/`DOHH` KO) |
+| **Integrity & Verification** | [`scripts/verify_ribotriad_integrity.py`](scripts/verify_ribotriad_integrity.py) `142/142 PASS`; [`scripts/verify_v10_audit4_parity.py`](scripts/verify_v10_audit4_parity.py) `101/101 PASS`; `unittest` (`tests/`) `10/10 OK` |
+
+---
+
+## 2. Verified Quantitative Ledger (What Survived vs. What Dissolved in `AUDIT 4`)
+
+### 2.1 Frozen `v0.6` Heritage (`GSE89704` Yeast Acute `eIF5Ad` vs `WT`, `VAULT_FINAL`)
+Trained strictly on combined `DEV + VAL_DEV` (`4,221` SacCer3 single-exon nuclear ORFs) and evaluated on paralog-purged `VAULT_FINAL` (`1,264` `primary_multi_mapping_purged` ORFs across `934` genes / `931` families; `1,234` `sensitivity_aa7mer_homology_purged` ORFs; `1,356` full ORFs; `33/33` L-BFGS `success = True`):
+- **Order-3 Tripeptide Decomposition (Confirmed on `GSE89704`):** `v0.6_Primary` (`O1 + Dense21 + Tri2_min1` over codons `-6..0`) improves held-out conditional-binomial log-likelihood over `Dense21` across Pooled (`+1,429.47 [+1,266.26, +1,607.11]`, `17.2` nats per `1,000` held-out sites), `B1 -> B2` (`+907.92 [+762.63, +1,059.71]`), and `B2 -> B1` (`+676.66 [+575.13, +790.59]`), beats `DenseTriEPA15` (`+288.59 [+206.19, +368.11]` pooled, `+162.94` `B1->B2`, `+191.73` `B2->B1`), clears `S2` negative controls (`-701.16` `WT1_vs_WT2`, `-362.97` `d1_vs_d2`, `-494.01` `Swapped`), and exceeds all in-run nulls on `S1` gene-disjoint cell concordance by both Pearson (`0.4465–0.6518` vs `0.2009–0.2674` max null) and Spearman (`0.3819–0.6033` vs `0.1744–0.2277` max null).
+- **Pre-Existing `v0.6` Qualifications (`T05-S27`, `T05-S33`, `T05-S34`):**
+  - `T05-S27` / `T05-S33`: `v0.6_Primary` trails the 3-seed GPU `MLP_3seed` ensemble in Pooled (`-500.97 [-703.41, -312.76]` primary; `-473.89 [-663.70, -286.28]` AA7) and is indistinguishable across batches (`+118.56 [-60.68, +300.62]` `B1->B2`, `+52.61 [-115.67, +217.11]` `B2->B1`). Prior `VAL_DEV` `MLP_3seed` equivalence was **demoted** pre-unseal by O.J.R. (`T05-S23`) and would have failed at `-253.92` vs `-43.30`.
+  - `T05-S34`: Order-2 (`Dense21 - O1 = +8,549.19` pooled) is qualified because non-treatment contrasts retain transferable Order-2 structure (`6.5%` on `d1_vs_d2`, `16.7%` on `Swapped`; `d1_vs_d2` `v0.6 - O1 = +194.12 [+14.24, +376.54]` passing via `< 10%` clause at `1.95%`), and cross-batch Order-2 `S1` Spearman `rho` (`0.3613`/`0.3673` primary) falls below `Swapped` max null (`0.3708` primary).
+
+### 2.2 Phase 2 `v1.0` External Validation & `AUDIT 4` Adjudication (`6 [BLOCKING]`, `5 [WORDING]`)
+
+| Cohort / Scope (`v1.0`) | Pre-Audit Reported Metrics (`3ca8f00`) | `AUDIT 4` Fable Adjudication (`docs/audit/AUDIT_LOG_RIBOTRIAD_V10.md`) | Surviving Status |
+|---|---|---|---|
+| **Cohort 2: `GSE91064` Yeast 5PSeq (`hyp2-1`/`hyp2-3` vs `BY4741`)** | `d* = 17 nt`; `hyp2-3` `o2 = +69.34`, `o3 = +19.19 [10.88, 27.31]` (`1.07` nats/1k), `vs GSE89704 rho = 0.6808`; `hyp2-1` balanced O3 null `+1.06 [-0.14, 2.24]` | **`A4-S8 [WORDING]`:** Pelechano-list `AUROC = 0.985–1.0` is circular (derived from `GSE91064`; internal check only); `cross_replicate_transfer` null (`hyp2-3` null at all orders, `hyp2-1` `O1 = -185.20`); `BY4741` null has `44` genes only; deviance explained `0.5%`–`3.0%` (`25–42` motifs). | **Minor positive yeast cross-assay check**, weak effect size (`1.07` nats/1k). |
+| **Cohort 4: `GSE115162` Yeast `3-AT` Order-1 Control** | Primary `CHX+TIG`: `o1 = +8,972.54 [7,553.57, 10,469.32]`, `(0):CAT 15.6233x`, `(0):CAC 8.6449x`, `AUROC = 1.0`, `o3/o1 = 0.00355` (`1.39` O3 nats/1k) | **`A4-S5 [BLOCKING]` + `A4-S9 [WORDING]`:** `< 0.05` ratio gate fails to discriminate (`GSE89704 = 0.040`, human `EIF5A = 0.012`); `WT_CHX_1 vs WT_CHX_2` (`O1 = +8,812.82`, `O2 = +901.43`) shows replicate `O1/O2` drift rivals treatment contrast. | **Clean Order-1 His-A-site control**, though `< 0.05` ratio rule is uninformative. |
+| **Cohort 3: `GSE132007` Human `EIF5A`/`DOHH` KO** | `EIF5A_KO` `o2 = +638.04`, `o3 = +54.94 [25.73, 84.11]` (`init` `nit=2500`, `o1/o2/o3` `status=0`); `DOHH_KO` `o2 = +624.15`, `o3 = +26.86 [-4.17, 58.18]` | **`A4-S5 [BLOCKING]`:** §5.2 control clause unscored (`NT_g1 vs NT_g2` non-null: `O1 +2,668.48`, `O2 +179.62`, `O3 +7.66`; `EIF5A_g1 vs g2` `O3 = +97.55 > KO +54.94`; between-guide O3 `+34.88, -14.93, -54.53, +10.27`). Human O3 collapses ~20× to `0.84` (`EIF5A`) / `0.45` (`DOHH`) nats/1k (below 3-AT's `1.39`). | **Human Order-3 DISSOLVED**; only **Order-2** (`9.8` vs `3.6` nats/1k in `NT`) is supportable. |
+| **`H_novel` Cross-Kingdom & `EIF5A–DOHH` Conservation** | Yeast vs human `rho = 0.3405` (`EIF5A`, `p = 9.999e-05`), `0.3139` (`DOHH`), `aa_bijection = 9.999e-05`, "AA-margin-residualized" `0.3646`/`0.3357`; `EIF5A vs DOHH rho = 0.9331`; `H_novel_zeroshot` raw QLL `-8,437 / -11,285` | **`A4-S1`–`A4-S4 [BLOCKING]` + `A4-S7`/`A4-S10 [WORDING]`:** `A4-S1` bijection bug relabeled only `6–7%` (true 20-AA relabeling gives `p ~ 0.004` / `0.009`, failing `< 0.005` on `DOHH`); `A4-S2` shared `slot × residue` leaked position specificity — proper `window × slot × residue` drops `rho` to `0.230 / 0.115` and removing `window × pair` collapses residual to **`+0.06 / -0.06`** (signal sits in `(-3,-2,-1)` `0.58/0.51` and `(-2,-1)` E–P pair `0.17/0.12`, NOT tripeptides); `A4-S3` pooled `NT` `-0.06` hides `+0.45` Pro vs `-0.52` non-P/G/D and KO peaks (`0.50`) in non-P/G/D with no orthogonal human perturbation control; `A4-S4` `0.9331` inflated by shared `NT` denominators (disjoint libraries give `0.47–0.67`, matching same-gene `0.47–0.48`); `A4-S7` `P-P-P` `0.82 [0.31, 2.87]` (`n=12`) is uninformative while `8/10` non-PPP (`P-G-X`) clear `1.0`; `A4-S10` yeast vector unsealed & scaling hypothesis untested. | **Tripeptide conservation & `0.93` DISSOLVED**; quantitative `rho ~ 0.3` confirms prior qualitative `PP/PG` literature at Order-1/2 (`(-2,-1)` E–P) without established perturbation specificity. |
+| **`VAULT_FINAL` Comparators** | `RiboTriad` leads `NB2 Ribo-DT`, `w_qb GBDT`, `MLP_3seed`, scratch `Riboformer` on yeast & human `eIF5A`; `Riboformer` wins `3-AT` (`+2,660.80` `xrep`) | **`A4-S6 [BLOCKING]`:** Asymmetric tuning (`RiboTriad` 16–48-pt CV + `100%` refit vs 1 config + `80%` train); GBDT lacked gene intercepts; baselines `< O1` on `4/6` cohorts; unverified PyTorch `Riboformer` (constant reference on pooled/human; `1–1` on true cross-rep runs); misleading `xrep` label. **`A4-S11 [WORDING]`:** Post-lock script provenance/cutoffs (`0.42` vs `0.50`, `3`-fold CV) unregistered. | **No comparator superiority claim survives.** |
+
+---
+
+## 3. Root-Cause Post-Mortem & Archive Shopping Verdict
+
+1. **Novel Biological Discovery Collapse:** Manjunath et al. (2019) and Pelechano & Alepuz (2017) already reported yeast-to-human conservation of `eIF5A`-dependent pausing at `PP`/`PG` motifs. `RiboTriad`'s incremental claim rested on **Order-3 tripeptide specificity** transferring quantitatively across kingdoms. `AUDIT 4` showed that in chronic 7-day human KO (`GSE132007`), Order-3 drops ~20× below acute yeast degron (`0.84` vs `17.2` nats/1k), and apparent yeast–human tripeptide concordance (`0.365`/`0.336`) collapses (`+0.06 / -0.06`) once position-specific `window × slot × residue` and `window × pair` lower-order terms are removed.
+2. **Debiaser-Alone Ceiling (`Multicollis-maximalis` Cycle 1 Law):** As documented in [`META_REVIEW_LESSONS.md`](file:///wsl.localhost/Ubuntu-24.04/home/oliver/code/Multicollis-maximalis/docs/triage/META_REVIEW_LESSONS.md), pure additive sequence-order/statistical decompositions face a structural ceiling unless embedded inside a domain-native physical link that breaks a strong incumbent on large unexplained variance (`R^2_rep - R^2_baseline >= 30%`). On `GSE89704`, frozen `v0.6` still trails a simple 3-seed MLP in pooled held-out likelihood (`-500.97` nats), and on `3-AT`, upstream ribosome collision waves outside `[-6, 0]` dominate.
+3. **Sibling `Multicollis-maximalis` Shopping Audit (2026-12-14):** Read-only inspection of `PRIMITIVES_INDEX.tsv`, `docs/datasets/INDEX.tsv`, `LEDGER.tsv`, `SYNTHESES.tsv`, `SHORTLIST.md`, and `thegraveyard/tombs/weft-ribo/TOMB.md` confirmed no pivot rescues `RiboTriad` *as `RiboTriad`* above modest-venue polish:
+   - `cambray2018_ecoli_244k_translation` (`cld726`: `REJECTED | ALREADY_SOLVED` after 8 years of dense ML benchmarks).
+   - `transcode_riboseq_ncorfs_nar2026` (`cld556`: `REJECTED | ASSUMPTION_MISMATCH` — sparse `<30 aa` tables, blurred 3-nt frames) & `nano_trnaseq_tmodbase_v2_2025` (`cld28`: `REJECTED | ASSUMPTION_MISMATCH`).
+   - `castillohair2024_5utr_mpra` (`cld744`) & `rnadecaycafe_apexseq_subcellular_kinetics_2025` (`cld752`) are **already shortlisted under `P-181 PhysSIM`**, targeting 5'-UTR initiation/stability rather than ribosome P/E/A-site tripeptides.
+   - Bacterial antibiotic / $\Delta efp$ Ribo-seq (`GSE86536`, `GSE61619`, `GSE64488`) paired with Proximal Causal Inference (`P-26`) or `21-vs-28 nt` / disome queuing (`P-78` Hawkes) either only re-verifies 2014–2016 stalling motifs or mismatches discrete 10-codon lattice TASEP exclusion dynamics, failing ROI relative to shortlisted Multicollis tracks.
+
+---
+
+## 4. Mandatory Salvage Sweep (Self-Contained Handoff)
+
+### 4.1 Reusable Code, Splits & Processing Assets
+1. **`RiboTriad` Conditional-Binomial Log-Ratio Estimator (`src/ribotriad/`, `P-21` Kernel):** Exact between-condition conditional-binomial parameterization (`log P(k_treat | n_tot, gene, x)`) cancels gene-expression, ORF-length, and library-depth baselines cleanly with fixed `(gene_id, guide)` intercepts and nested ridge blocks (`O1 -> AllPairs -> Tri2_min1`), avoiding negative-binomial dispersion instability; parity-tested (`10/10 OK`).
+2. **Paralog-Family & `AA7`-Containment Leak-Proof Split Engine:** Sequence-only `mmseqs2` / `AA-7mer` union-find clustering and multi-mapping audit for SacCer3 (`splits/yeast_paralog_clusters.json`, `splits/vault_final_paralog_purge.json`) and GRCh38 / GENCODE v47 (`19,456` genes → `15,892` families, [`scripts/v10_build_human_paralogs.py`](scripts/v10_build_human_paralogs.py)).
+3. **Dual Pearson + Spearman `Swapped_d1WT2_vs_WT1d2` & Replicate Control Calibration:** Explicit batch/replicate pairing controls that exposed real-replicate drift (`WT_CHX_1 vs 2` `O1 = +8,812.82`, `NT_g1 vs g2` `O2 = +179.62`) often mistaken for biological signal.
+4. **End-to-End Local FASTQ → Exact P-Site / 5PSeq Pipeline (`scripts/v10_fastq_*.py`, `scripts/v10_build_human_indexes.py`):** Verified adapter/UMI extraction (`CACTC_UMI_4_6` vs `CLASSIC_CTGT`, `-u 2 -u -10`, 5PSeq `-u 8`), `DEV`-only 3'-end offset calibration, and `Bowtie` transcriptome mapping.
+
+### 4.2 Four Anti-Pattern Lessons for `Multicollis-maximalis` (`META_REVIEW_LESSONS.md`)
+1. **Acute Degron vs. Chronic CRISPR KO Higher-Order Signal Cliff (`20×`):** Acute auxin-degron depletion (`GSE89704`, hours) preserves crisp Order-3 tripeptide stalling (`17.2` nats/1k), whereas chronic 7-day CRISPR knockout (`GSE132007`) collapses Order-3 ~20× (`0.84` / `0.45` nats/1k) via translational adaptation, leaving only Order-1/Order-2 structure and intra-guide batch noise (`+97.55` > KO `+54.94`).
+2. **Shared-Control Denominator Correlation Inflation (`A4-S4`):** Comparing two perturbations normalized against a *shared* control denominator (`EIF5A_KO/NT` vs `DOHH_KO/NT`) manufactured `rho = 0.9331`; splitting onto completely disjoint control libraries drops concordance to `0.47–0.67` (matching the same-gene between-guide ceiling `0.47–0.48`). Mandate disjoint control replicates whenever computing `cor(KO_A/Ctrl, KO_B/Ctrl)`.
+3. **Overlapping-Window Marginal Residualization Leakage (`A4-S2`):** When motifs overlap across multiple ribosome windows (e.g., `(-2,-1,0)` and `(-3,-2,-1)`), residualizing shared `slot × residue` parameters leaves real position-specific single-residue and adjacent-pair signal inside the putative "tripeptide residual" (`0.365` → `+0.06` once `window × slot × residue` and `window × pair` are stripped). Always condition nuisances at `(window × lower-order margin)` granularity.
+4. **Subset-Restricted Alphabet Bijection Permutation Trap (`A4-S1`):** Applying a 20-AA bijection permutation *only* when the relabeled motif survives in the observed subset and uniformly shuffling the remaining `93%` silently degenerates the constrained margin-preserving null into an unconstrained shuffle (`p = 9.999e-05` vs true `0.004`/`0.009`). Permute the underlying 20-AA alphabet globally first, then evaluate on surviving overlap.
+
+### 4.3 Tombstone Archive Metadata Stub (`thegraveyard` Ready)
+- **Frozen `v0.6` Integrity Lock:** All 14 frozen `v0.6` files and digests remain unmodified (`142/142 PASS` via `scripts/verify_ribotriad_integrity.py`).
+- **Tomb Compaction Target (if later compacted by O.J.R.):** `thegraveyard/tombs/RiboTriad/TOMB.md` + `KILL_REPORT.md` (preserving `scripts/`, `splits/`, `src/ribotriad/`, `docs/audit/`, and `results/*.json` history via Git).
+
+---
+
+## 5. Resurrection Conditions
+
+Reopen `RiboTriad` **only if** one of the following holds:
+1. **Lean Methodological / Negative-Transfer Manuscript (Zero New Cohorts):** Resolve all 11 `AUDIT 4` steers (`A4-S1`–`A4-S11`) directly—fixing the true 20-AA bijection test, reporting position-specific `window × slot × residue` + `(-2,-1)` E–P pair transfer rather than tripeptide conservation, restricting human claims to Order-2 with disjoint `EIF5A`–`DOHH` controls, stating the missing orthogonal human perturbation control, and tuning/equalizing `Ribo-DT`/`Riboformer`/`GBDT`/`MLP` symmetrically (adding gene intercepts to `GBDT`)—targeted strictly at a specialized methodological/RNA venue (*PCI Genomics* / *Bioinformatics* / *RNA*).
+2. **Acute Human Degron Benchmark Cohort:** A high-depth human Ribo-seq dataset using **acute** `eIF5A`/`DOHH` degron depletion (matching yeast timescale) alongside `n >= 3` guides/replicates and an orthogonal human translation perturbation control becomes publicly available.

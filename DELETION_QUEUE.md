@@ -5,25 +5,31 @@
 
 ---
 
-## 1. Flagged Repos for Deletion (`1` Repo | `75.10 MB` Reclaimable)
+## 1. Flagged Repos for Deletion (`2` Repos | `1.51 GB` Reclaimable)
 
 ```text
-weft-qec | 75.10 MB | /home/oliver/code/weft-qec | git@github.com:ojr-projects/weft-qec.git | tombs/weft-qec/TOMB.md
+RiboTriad |   1.44 GB | /home/oliver/code/RiboTriad | git@github.com:ojr-projects/RiboTriad.git | tombs/RiboTriad/TOMB.md
+weft-qec  |  75.10 MB | /home/oliver/code/weft-qec  | git@github.com:ojr-projects/weft-qec.git  | tombs/weft-qec/TOMB.md
 ```
 
 ---
 
-## 2. Flagged Tracks for Deletion (`8` Tracks | `7.68 MB` Reclaimable)
+## 2. Flagged Tracks for Deletion (`13` Tracks | `11.16 MB` Reclaimable)
 
 ```text
 Multicollis-maximalis__07_twinpeaks               |   3.22 MB | /home/oliver/code/Multicollis-maximalis/workspaces/07_twinpeaks               | remnants/Multicollis-maximalis__07_twinpeaks/TOMB.md
+Multicollis-maximalis__12_ecdna_coset             |   2.38 MB | /home/oliver/code/Multicollis-maximalis/workspaces/12_ecdna_coset             | remnants/Multicollis-maximalis__12_ecdna_coset/TOMB.md
 Multicollis-maximalis__cld319_bridge_rna_epistasis |   1.89 MB | /home/oliver/code/Multicollis-maximalis/workspaces/cld319_bridge_rna_epistasis | remnants/Multicollis-maximalis__cld319_bridge_rna_epistasis/TOMB.md
+Multicollis-maximalis__cld721_p79_metabolome_geom |   1.04 MB | /home/oliver/code/Multicollis-maximalis/workspaces/cld721_p79_metabolome_geom | remnants/Multicollis-maximalis__cld721_p79_metabolome_geom/TOMB.md
 Multicollis-maximalis__cld108_dms_floor_epistasis | 813 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld108_dms_floor_epistasis | remnants/Multicollis-maximalis__cld108_dms_floor_epistasis/TOMB.md
 Multicollis-maximalis__cld17_splicedrug_ortho_demix | 463 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld17_splicedrug_ortho_demix | remnants/Multicollis-maximalis__cld17_splicedrug_ortho_demix/TOMB.md
 Multicollis-maximalis__01_nhanes_extremal         | 443 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/01_nhanes_extremal         | remnants/Multicollis-maximalis__01_nhanes_extremal/TOMB.md
 Multicollis-maximalis__09_scalefree_me            | 359 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/09_scalefree_me            | remnants/Multicollis-maximalis__09_scalefree_me/TOMB.md
 Multicollis-maximalis__10_scalefree_sga           | 311 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/10_scalefree_sga           | remnants/Multicollis-maximalis__10_scalefree_sga/TOMB.md
 Multicollis-maximalis__cld66_scp_mnar_factors     | 244 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld66_scp_mnar_factors     | remnants/Multicollis-maximalis__cld66_scp_mnar_factors/TOMB.md [DEP: docs/triage/PRIMITIVES_REGISTRY.md (P-65 code_ref)]
+Multicollis-maximalis__cld670_yeast_complex_strain |  27 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld670_yeast_complex_strain | remnants/Multicollis-maximalis__cld670_yeast_complex_strain/TOMB.md
+Multicollis-maximalis__cld571_crossnobis_gi       |  17 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld571_crossnobis_gi       | remnants/Multicollis-maximalis__cld571_crossnobis_gi/TOMB.md
+Multicollis-maximalis__cld377_hiphop_moa_sim      |  16 KB    | /home/oliver/code/Multicollis-maximalis/workspaces/cld377_hiphop_moa_sim      | remnants/Multicollis-maximalis__cld377_hiphop_moa_sim/TOMB.md
 ```
 
 ---
@@ -66,5 +72,5 @@ weft-hillclimb__triage_graveyard        | 15 KB -> 5 KB | remnants/weft-hillclim
 
 - **Pending Compaction:** `0` uncompacted whole-repo targets and `0` unharvested sub-workspace kill/parked tracks.
 - **Excluded / Active Parents (NOT Flagged for Whole-Repo Deletion):**
-  - `weft-phase` (`1.44 GB`, `partial_kill`): Claim B (`S_cross`) killed; Claim A (`WEFT-Phase-MC`) passed `AUDIT 3` with an active manuscript.
+  - `weft-phase` (`4.16 GB`, `partial_kill`): Claim B (`S_cross`) killed; Claim A (`WEFT-Phase-MC`) passed `AUDIT 3` with an active manuscript.
   - `Multicollis-maximalis` & `weft-hillclimb` (`multi_workspace_active`): Active multi-workspace repos whose dead/parked tracks live in §2–§4 above.

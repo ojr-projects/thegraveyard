@@ -1,6 +1,6 @@
 # Pairwise Graveyard Interaction & Compatibility Matrix (`crypt/interactions/PAIRWISE_MATRIX.md`)
 
-> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`26`** corpses (`12` tombs + `14` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
+> `[VERIFIED]` Shared-failure & complementary-kernel map across all **`32`** corpses (`13` tombs + `19` remnants). `[SYNTHESIS — UNTESTED]` links point directly to `S01`–`S10`.
 
 ---
 
@@ -33,7 +33,13 @@
 | **[`cld108_dms_floor_epistasis`](Multicollis-maximalis__cld108_dms_floor_epistasis.md)** | `L01`, `L04`, `L07` | `5`-field MaveDB union clustering, `output_count == 0 -> NA` check, Go `WLS`/`Tobit` DMS suite | `× 09_scalefree_me` & `10_scalefree_sga` (`P-02` `0/3` trilogy); `× MonoPep` + `07_twinpeaks` ([`S03`](../syntheses/S03_cross_assay_domain_shift_auditor.md)) |
 | **[`cld17_splicedrug_ortho_demix`](Multicollis-maximalis__cld17_splicedrug_ortho_demix.md)** | `L01`, `L05` | Pure-Go `P-01` `MonoRank2-HardOrtho` + `[0,1]` Tobit + `DemixExtremeRays` kernel | `× 07_twinpeaks` (`P-01` extreme-floor `97.7%` support test); `× 10_weft_dupguard` + `weft-audit` (`L03`/`L05` minigene trap) |
 | **[`cld319_bridge_rna_epistasis`](Multicollis-maximalis__cld319_bridge_rna_epistasis.md)** | `L01`, `L04`, `L06` | `barcode.go` R2 flank matcher (`r=0.97744`), `P-04` Woodbury CR3 Go kernel (`p04_sim.go`) | `× MonoPep` & `07_twinpeaks` (`36/36 → 0/36` `lod_floor` mirage); `× 07_weft_radon` + `weft-rna` (spinoff `11_bridge_rna_biophysics`) |
+| **[`RiboTriad`](RiboTriad.md)** | `L01`, `L02`, `L04`, `L05`, `L07` | `PRIM-20` (`P-21` cond.-binomial, 5-term pos. basis, GENCODE v47 `15,892` paralogs) | `× weft-ribo` (direct descendant); `× MonoPep` (`A4-S2` = discrete `G7b`); `× cld319` (`PRIM-20` splits) |
 | **[`cld66_scp_mnar_factors`](Multicollis-maximalis__cld66_scp_mnar_factors.md)** | `L04`, `L05`, `L06` | `PRIM-18` (`P-65` pure-Go `xiong_pelger.go` + CSR-WALS `omicsGMF`, `vol_norm` check) | `× weft-scalefree` (`U-S33` `>65%` dropout wall); `× chromatin-repair` (`N_eff`); `× 01_nhanes_extremal` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
+| **[`12_ecdna_coset`](Multicollis-maximalis__12_ecdna_coset.md)** | `L04`, `L05`, `L06`, `L07` | `CanonicalizeSampleID` line-level grouping, Kirchhoff flow audit (`<=3.8e-6`) | `× weft-qec` (QEC→Genomics inertia); `× eccdna_investigation` (`AA` ambiguity in [`S02`](../syntheses/S02_bitset_unique_repeat_stratified_longread_ecdna.md)); `× Multicollis triage` (`L07`) |
+| **[`cld377_hiphop_moa_sim`](Multicollis-maximalis__cld377_hiphop_moa_sim.md)** | `L04`, `L06`, `L08` | Phase-0 mirror/chem-chemistry gate (`Dutta 2026` & `Coulombe-Huntington 2026` leads) | `× 10_scalefree_sga` & `cld108` (`P-02` `0/4` final closure); `× Multicollis triage` (`v1 G1`) |
+| **[`cld571_crossnobis_gi`](Multicollis-maximalis__cld571_crossnobis_gi.md)** | `L04`, `L06` | Perturb-seq null-vs-null inversion proof, Zenodo `13350497` inventory | `× cld721_p79_metabolome_geom` (`P-79` twin kill); `× Multicollis triage` (`Q=I` domain fit) |
+| **[`cld670_yeast_complex_strain`](Multicollis-maximalis__cld670_yeast_complex_strain.md)** | `L04`, `L05` | `$n_k=1$` `UT-IGSP` veto, live `77.7%` trans-hotspot pQTL plurality check | `× weft-epidemiology` & `chromatin-repair` (hotspot LD `L05`); `× cld66` (`<4%` vs `66%` NA bounds) |
+| **[`cld721_p79_metabolome_geom`](Multicollis-maximalis__cld721_p79_metabolome_geom.md)** | `L02`, `L04`, `L06` | `PRIM-19` (`Crossnobis` + `Procrustes–Bures` Go kernel), `Ref-Crossnobis` (`Fixed_Ctrl_Prec`) | `× cld571_crossnobis_gi` (`E-distance` superiority); `× 01_nhanes_extremal` ([`S01`](../syntheses/S01_burst_stratified_icu_tail_cascades.md)) |
 
 ---
 
